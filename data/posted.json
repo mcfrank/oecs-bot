@@ -118,7 +118,8 @@
     "32a49570-936f-4fa0-b170-5b2a7dc3fbcf",
     "e4a8e626-0dd5-4eeb-8bca-36c950e99be4",
     "e4bf505d-63e2-403d-b492-492533f8981c",
-    "078ac821-b373-4083-af6b-b5f67210133f"
+    "078ac821-b373-4083-af6b-b5f67210133f",
+    "671362c9-ba86-4a31-8c0c-66a2f7d16240"
   ],
   "history": [
     {
@@ -1135,6 +1136,14 @@
       "date": "2026-11-27T21:53:00.480Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n3d6ert47y24",
       "bluesky_cid": "bafyreigmy5dyw62vh7ydockjoyzf2gquldl7elhpjl4fd5s37sc2iecg5u"
+    },
+    {
+      "id": "671362c9-ba86-4a31-8c0c-66a2f7d16240",
+      "slug": "i3s7fym4",
+      "title": "Common Ground",
+      "date": "2026-12-01T03:43:06.441Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n3lddljepr25",
+      "bluesky_cid": "bafyreicqdazxynyekhn5p36lpgtkz3cscj7xic7v4ll25txzyx63t5lffi"
     }
   ]
 }

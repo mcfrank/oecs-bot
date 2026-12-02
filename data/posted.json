@@ -119,7 +119,8 @@
     "e4a8e626-0dd5-4eeb-8bca-36c950e99be4",
     "e4bf505d-63e2-403d-b492-492533f8981c",
     "078ac821-b373-4083-af6b-b5f67210133f",
-    "671362c9-ba86-4a31-8c0c-66a2f7d16240"
+    "671362c9-ba86-4a31-8c0c-66a2f7d16240",
+    "7b420317-7b9a-45fd-92da-2e6e8ccc7d2e"
   ],
   "history": [
     {
@@ -1144,6 +1145,14 @@
       "date": "2026-12-01T03:43:06.441Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n3lddljepr25",
       "bluesky_cid": "bafyreicqdazxynyekhn5p36lpgtkz3cscj7xic7v4ll25txzyx63t5lffi"
+    },
+    {
+      "id": "7b420317-7b9a-45fd-92da-2e6e8ccc7d2e",
+      "slug": "lwxmte1p",
+      "title": "Bayesian Models of Cognition",
+      "date": "2026-12-02T11:41:35.136Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n3ook36t3h2a",
+      "bluesky_cid": "bafyreia6yrjmenfa6yjirupuk2hwsrqrwwxwipmydajtftbsdt2wltiqta"
     }
   ]
 }

@@ -121,7 +121,8 @@
     "078ac821-b373-4083-af6b-b5f67210133f",
     "671362c9-ba86-4a31-8c0c-66a2f7d16240",
     "7b420317-7b9a-45fd-92da-2e6e8ccc7d2e",
-    "0582140e-5b82-4159-842b-d8bd56c81e9a"
+    "0582140e-5b82-4159-842b-d8bd56c81e9a",
+    "f61797a0-b01f-42f7-95f8-7f9f333ab8b5"
   ],
   "history": [
     {
@@ -1162,6 +1163,14 @@
       "date": "2026-12-03T15:45:49.395Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n3rmnqcct62k",
       "bluesky_cid": "bafyreib5n5ssmbnem7y3pzjqbionfk3taqfukh56pu66o2hxhcroznen34"
+    },
+    {
+      "id": "f61797a0-b01f-42f7-95f8-7f9f333ab8b5",
+      "slug": "ztivn7hx",
+      "title": "Levels of Analysis",
+      "date": "2026-12-04T21:26:05.729Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n3uq54afm32h",
+      "bluesky_cid": "bafyreidcmctswjka5uzzjtw4pmjrwnxiwve3hhtbiexms3bjpdfzfbqfxq"
     }
   ]
 }

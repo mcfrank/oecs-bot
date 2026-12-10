@@ -124,7 +124,8 @@
     "0582140e-5b82-4159-842b-d8bd56c81e9a",
     "f61797a0-b01f-42f7-95f8-7f9f333ab8b5",
     "7e3ee15a-fb66-43e0-8f3a-ecbef43af410",
-    "e2c0ca66-c45d-4a0a-b8a5-10b6f5a340a7"
+    "e2c0ca66-c45d-4a0a-b8a5-10b6f5a340a7",
+    "19a2c99d-1bad-429a-8cbb-812483a0c311"
   ],
   "history": [
     {
@@ -1189,6 +1190,14 @@
       "date": "2026-12-08T23:58:48.567Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n472jupv422a",
       "bluesky_cid": "bafyreih4adipdkfygtgxgdb5gbqlri2clik4a4wgmjjzsirqjmprse74sa"
+    },
+    {
+      "id": "19a2c99d-1bad-429a-8cbb-812483a0c311",
+      "slug": "5cdl3f1m",
+      "title": "Citizen Science",
+      "date": "2026-12-10T04:00:21.954Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4byipq6tn2f",
+      "bluesky_cid": "bafyreigboxh4ralnkzc3qfkqzjh45mdpfizwadv7tkjhipg6igu32sqkeu"
     }
   ]
 }

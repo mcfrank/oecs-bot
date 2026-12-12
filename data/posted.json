@@ -126,7 +126,8 @@
     "7e3ee15a-fb66-43e0-8f3a-ecbef43af410",
     "e2c0ca66-c45d-4a0a-b8a5-10b6f5a340a7",
     "19a2c99d-1bad-429a-8cbb-812483a0c311",
-    "a7b4f718-9eef-4e5a-b186-ac4b4305960e"
+    "a7b4f718-9eef-4e5a-b186-ac4b4305960e",
+    "ae707372-ad2c-41f0-83b2-2a3dac73963d"
   ],
   "history": [
     {
@@ -1207,6 +1208,14 @@
       "date": "2026-12-11T06:29:46.270Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4ercsuc3t2z",
       "bluesky_cid": "bafyreiakogbszrwuprvcbgmhgor6zvvumcoelsfz5ukfb5x3zcyy4dzuxa"
+    },
+    {
+      "id": "ae707372-ad2c-41f0-83b2-2a3dac73963d",
+      "slug": "8c02n2f1",
+      "title": "Computational Models of Memory",
+      "date": "2026-12-12T06:27:06.006Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4hbmx7npp2k",
+      "bluesky_cid": "bafyreievqzq6dqg6262gn65dtyqo2okevwlf5xq5u7k7ac2psfsd4kyusy"
     }
   ]
 }

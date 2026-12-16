@@ -129,7 +129,8 @@
     "a7b4f718-9eef-4e5a-b186-ac4b4305960e",
     "ae707372-ad2c-41f0-83b2-2a3dac73963d",
     "74a15520-6887-41a9-8037-e26ac0a3103c",
-    "fea3a130-60e8-4a85-a556-b544949b7209"
+    "fea3a130-60e8-4a85-a556-b544949b7209",
+    "bd18e60f-2d3c-40dc-a952-42dd663436a5"
   ],
   "history": [
     {
@@ -1234,6 +1235,14 @@
       "date": "2026-12-16T06:25:33.608Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4rdfuuj3u25",
       "bluesky_cid": "bafyreihgrqov6x5ffvuxo4m6gqvd57k5sa7o36ndarbe3cljpveazyx3pa"
+    },
+    {
+      "id": "bd18e60f-2d3c-40dc-a952-42dd663436a5",
+      "slug": "0i6tb22l",
+      "title": "Economic Games",
+      "date": "2026-12-16T21:37:28.993Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4swejhpmm2j",
+      "bluesky_cid": "bafyreidyjutxce4udqhzhkyu4ens4rsrdcaofcll746dm5dn4cm2lprexa"
     }
   ]
 }

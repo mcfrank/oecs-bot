@@ -128,7 +128,8 @@
     "19a2c99d-1bad-429a-8cbb-812483a0c311",
     "a7b4f718-9eef-4e5a-b186-ac4b4305960e",
     "ae707372-ad2c-41f0-83b2-2a3dac73963d",
-    "74a15520-6887-41a9-8037-e26ac0a3103c"
+    "74a15520-6887-41a9-8037-e26ac0a3103c",
+    "fea3a130-60e8-4a85-a556-b544949b7209"
   ],
   "history": [
     {
@@ -1225,6 +1226,14 @@
       "date": "2026-12-15T10:42:25.398Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4pbcav3yr24",
       "bluesky_cid": "bafyreidoik63yje3byiehse4fftreeavorr66zuicclcqmiec3zosdpyxm"
+    },
+    {
+      "id": "fea3a130-60e8-4a85-a556-b544949b7209",
+      "slug": "kxdcbmqe",
+      "title": "Syntactic Priming",
+      "date": "2026-12-16T06:25:33.608Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4rdfuuj3u25",
+      "bluesky_cid": "bafyreihgrqov6x5ffvuxo4m6gqvd57k5sa7o36ndarbe3cljpveazyx3pa"
     }
   ]
 }

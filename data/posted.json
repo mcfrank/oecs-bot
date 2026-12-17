@@ -130,7 +130,8 @@
     "ae707372-ad2c-41f0-83b2-2a3dac73963d",
     "74a15520-6887-41a9-8037-e26ac0a3103c",
     "fea3a130-60e8-4a85-a556-b544949b7209",
-    "bd18e60f-2d3c-40dc-a952-42dd663436a5"
+    "bd18e60f-2d3c-40dc-a952-42dd663436a5",
+    "4c3b0935-29d1-4d17-9602-e33ef33a2494"
   ],
   "history": [
     {
@@ -1243,6 +1244,14 @@
       "date": "2026-12-16T21:37:28.993Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4swejhpmm2j",
       "bluesky_cid": "bafyreidyjutxce4udqhzhkyu4ens4rsrdcaofcll746dm5dn4cm2lprexa"
+    },
+    {
+      "id": "4c3b0935-29d1-4d17-9602-e33ef33a2494",
+      "slug": "8q02cvue",
+      "title": "Theory of Mind",
+      "date": "2026-12-17T18:17:11.833Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4v3nckvtz2m",
+      "bluesky_cid": "bafyreibvcmvqclg2ai6l6zz4hmhalvf6ptnag3kjad437nnquabmgv23ee"
     }
   ]
 }

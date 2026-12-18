@@ -131,7 +131,8 @@
     "74a15520-6887-41a9-8037-e26ac0a3103c",
     "fea3a130-60e8-4a85-a556-b544949b7209",
     "bd18e60f-2d3c-40dc-a952-42dd663436a5",
-    "4c3b0935-29d1-4d17-9602-e33ef33a2494"
+    "4c3b0935-29d1-4d17-9602-e33ef33a2494",
+    "e223a86b-8d6d-4a35-b69a-dd9b081c31b2"
   ],
   "history": [
     {
@@ -1252,6 +1253,14 @@
       "date": "2026-12-17T18:17:11.833Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4v3nckvtz2m",
       "bluesky_cid": "bafyreibvcmvqclg2ai6l6zz4hmhalvf6ptnag3kjad437nnquabmgv23ee"
+    },
+    {
+      "id": "e223a86b-8d6d-4a35-b69a-dd9b081c31b2",
+      "slug": "5wqto9iq",
+      "title": "Linguistic Variation",
+      "date": "2026-12-18T18:01:08.005Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4xl7iu6rf2m",
+      "bluesky_cid": "bafyreia22efftlp73q5t373eofo6bzvvu6iurzidmyboeqmlqwkgjyjpue"
     }
   ]
 }

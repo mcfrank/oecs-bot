@@ -132,7 +132,8 @@
     "fea3a130-60e8-4a85-a556-b544949b7209",
     "bd18e60f-2d3c-40dc-a952-42dd663436a5",
     "4c3b0935-29d1-4d17-9602-e33ef33a2494",
-    "e223a86b-8d6d-4a35-b69a-dd9b081c31b2"
+    "e223a86b-8d6d-4a35-b69a-dd9b081c31b2",
+    "5ff6246e-5a1e-4605-b50c-c43663584b7f"
   ],
   "history": [
     {
@@ -1261,6 +1262,14 @@
       "date": "2026-12-18T18:01:08.005Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n4xl7iu6rf2m",
       "bluesky_cid": "bafyreia22efftlp73q5t373eofo6bzvvu6iurzidmyboeqmlqwkgjyjpue"
+    },
+    {
+      "id": "5ff6246e-5a1e-4605-b50c-c43663584b7f",
+      "slug": "8p0rfzey",
+      "title": "Word Meaning",
+      "date": "2026-12-21T21:37:03.320Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n57ioelbgo24",
+      "bluesky_cid": "bafyreic6gmkot7uvcrlaenuyanaevqszx3fx3ie4p3h6v4qthj26wqtlde"
     }
   ]
 }

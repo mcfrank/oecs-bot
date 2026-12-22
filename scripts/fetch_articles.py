@@ -1,184 +1,162 @@
-"""Fetch OECS articles from the PubPub API and write them to data/.
+"""Fetch published OECS articles from Underlay and write them to data/.
 
-The API lives at oecs.pubpub.org; oecs.mit.edu is now a static site with no API.
-PubPub sits behind Cloudflare, which blocks plain HTTP clients (the old bot
-broke on this). curl_cffi with browser impersonation gets through. Auth uses the
-OECS account (keccak-512 hashed password), same scheme as the crosslinker.
+Underlay (underlay.org) is the published copy of the encyclopedia that the live
+site is built from. Unlike the PubPub API, it can be read from GitHub Actions.
 
 Outputs:
   data/articles/<slug>.json  full record (incl. plain_text, for summaries)
   data/index.json            lean list the poster reads
 
-Run:  python scripts/fetch_articles.py [--limit N]
-Env (.secrets):  OECS_ACCOUNT, OECS_PASSWORD
+Run:  python scripts/fetch_articles.py
+Env (.secrets):  UNDERLAY_TOKEN (read-only)
 """
-import argparse
 import json
 import os
 import re
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from Crypto.Hash import keccak
-from curl_cffi import requests
+import requests
+from bs4 import BeautifulSoup
 from dotenv import load_dotenv
+from requests.adapters import HTTPAdapter
+from urllib3.util import Retry
 
 ROOT = Path(__file__).resolve().parents[1]
-IMAGE_RE = re.compile(r"https://assets\.pubpub\.org/[^\"'\\ )]+\.(?:png|jpg|jpeg|gif|webp)", re.IGNORECASE)
+INDEX = ROOT / "data" / "index.json"
+FIELDS = ("id", "slug", "title", "authors", "doi", "link", "abstract", "image_url")
+ASSET_RE = re.compile(r"(?:ul:asset|sha256):([0-9a-f]{64})")
+IMAGE_RE = re.compile(r"^https://assets\.pubpub\.org/.+\.(?:png|jpe?g|gif|webp)$", re.IGNORECASE)
 
 
-def load_config():
-    return json.loads((ROOT / "config.json").read_text())["pubpub"]
+def make_session(token):
+    session = requests.Session()
+    session.headers["Authorization"] = f"Bearer {token}"
+    retry = Retry(total=5, backoff_factor=1, status_forcelist=(429, 500, 502, 503, 504))
+    session.mount("https://", HTTPAdapter(max_retries=retry))
+    return session
 
 
-def login(session, base_url, email, password):
-    h = keccak.new(digest_bits=512)
-    h.update(password.encode("utf-8"))
-    resp = session.post(
-        f"{base_url}/login",
-        json={"email": email, "password": h.hexdigest()},
-        headers={"Accept": "application/json"},
-        timeout=60,
-    )
-    if not resp.ok:
-        # cf-mitigated means Cloudflare blocked us; otherwise PubPub refused the login.
-        raise SystemExit(
-            f"Login failed: HTTP {resp.status_code}, server={resp.headers.get('server')}, "
-            f"cf-mitigated={resp.headers.get('cf-mitigated')}, body: {resp.text[:300]!r}"
-        )
-
-
-def get_json(session, url, params=None):
-    resp = session.get(url, params=params, headers={"Accept": "application/json"}, timeout=60)
+def get(session, url, **params):
+    resp = session.get(url, params=params, timeout=60)
     resp.raise_for_status()
-    return resp.json()
+    return resp
 
 
-def doc_to_text(node):
-    """Flatten a ProseMirror doc into plain text."""
-    out = []
-
-    def walk(n):
-        if isinstance(n, dict):
-            if n.get("type") == "text":
-                out.append(n.get("text", ""))
-            for v in n.get("content", []) or []:
-                walk(v)
-        elif isinstance(n, list):
-            for x in n:
-                walk(x)
-
-    walk(node)
-    return re.sub(r"\s+", " ", "".join(out)).strip()
+def get_records(session, base, version, kind):
+    """All records of one type, as {id: data}."""
+    out, limit = {}, 500
+    while True:
+        page = get(session, f"{base}/versions/{version}/records", type=kind, limit=limit, offset=len(out)).json()["records"]
+        out.update({r["id"]: r["data"] for r in page})
+        if len(page) < limit:
+            return out
 
 
-def first_paragraph(doc):
-    """Text of the first non-empty paragraph — OECS articles have no formal
-    abstract field, but the opening paragraph serves as one."""
-    def find(node):
-        if isinstance(node, dict):
-            if node.get("type") == "paragraph":
-                t = doc_to_text(node)
-                if t:
-                    return t
-            for v in node.get("content", []) or []:
-                r = find(v)
-                if r:
-                    return r
-        elif isinstance(node, list):
-            for x in node:
-                r = find(x)
-                if r:
-                    return r
-        return None
-
-    return find(doc) or ""
+def clean(text):
+    return re.sub(r"\s+", " ", text).strip()
 
 
-def authors_from(pub):
-    """Ordered list of author names (attributions flagged isAuthor)."""
-    attrs = [a for a in (pub.get("attributions") or []) if a.get("isAuthor")]
-    attrs.sort(key=lambda a: a.get("order") or 0)
-    return [a["name"] for a in attrs if a.get("name")]
+def parse_html(html, asset_urls):
+    """(abstract, plain text, figure URL) of a rendered article. The abstract is
+    the first non-empty paragraph; OECS articles have no formal abstract field."""
+    soup = BeautifulSoup(html, "html.parser")
+    for duplicate in soup.select(".katex-mathml"):  # hidden second copy of each formula
+        duplicate.decompose()
+    image_url = None
+    for img in soup.find_all("img"):
+        src = img.get("src") or ""
+        asset = ASSET_RE.search(src)
+        url = asset_urls.get(asset.group(1)) if asset else src
+        if url and IMAGE_RE.match(url):
+            image_url = url
+            break
+    abstract = next((t for p in soup.find_all("p") if (t := clean(p.get_text()))), "")
+    return abstract, clean(soup.get_text(" ")), image_url
+
+
+def check_against_previous(index):
+    """Refuse to replace a good index with a truncated or mismatched one."""
+    if not INDEX.exists():
+        return
+    old = {a["slug"]: a["id"] for a in json.loads(INDEX.read_text())}
+    new = {a["slug"]: a["id"] for a in index}
+    if len(new) < 0.9 * len(old):
+        raise SystemExit(f"Only {len(new)} articles fetched, {len(old)} before. Nothing written.")
+    changed = [s for s in old if s in new and old[s] != new[s]]
+    if changed:  # ids key the post history and the summaries
+        raise SystemExit(f"{len(changed)} article ids changed, e.g. {changed[0]}. Nothing written.")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Fetch OECS PubPub articles.")
-    parser.add_argument("--limit", type=int, default=None, help="Limit number of pubs fetched (for testing).")
-    args = parser.parse_args()
-
     load_dotenv(ROOT / ".secrets")
-    email = os.getenv("OECS_ACCOUNT")
-    password = os.getenv("OECS_PASSWORD")
-    if not (email and password):
-        raise SystemExit("Missing OECS_ACCOUNT / OECS_PASSWORD in .secrets")
+    token = os.getenv("UNDERLAY_TOKEN")
+    if not token:
+        raise SystemExit("Missing UNDERLAY_TOKEN in .secrets")
 
-    cfg = load_config()
-    base = cfg["base_url"]
-    session = requests.Session(impersonate="chrome")
-    login(session, base, email, password)
-
-    pubs = get_json(
-        session,
-        f"{base}/collectionPubs",
-        params={
-            "collectionId": cfg["collection_id"],
-            "communityId": cfg["community_id"],
-            "limit": cfg.get("limit", 1000),
-            "offset": 0,
-        },
+    cfg = json.loads((ROOT / "config.json").read_text())["underlay"]
+    base = f"{cfg['base_url']}/api/collections/{cfg['owner']}/{cfg['collection']}"
+    session = make_session(token)
+    version = get(session, f"{base}/versions/latest").json()["semver"]
+    pubs, releases, users, attributions = (
+        get_records(session, base, version, kind) for kind in ("Pub", "Release", "User", "PubAttribution")
     )
-    # The API also returns accepted-but-unpublished pubs; those have no releases.
-    pubs = [p for p in pubs if p.get("releases")]
-    if args.limit:
-        pubs = pubs[: args.limit]
-    print(f"Fetched {len(pubs)} pubs from collection")
 
-    articles_dir = ROOT / "data" / "articles"
-    articles_dir.mkdir(parents=True, exist_ok=True)
+    releases_by_pub = defaultdict(list)
+    for r in releases.values():
+        releases_by_pub[r["pubId"]].append(r)
+    attributions_by_pub = defaultdict(list)
+    for a in attributions.values():
+        attributions_by_pub[a["pubId"]].append(a)
 
-    index = []
-    for i, pub in enumerate(pubs, 1):
-        pub_id = pub.get("id")
-        slug = pub.get("slug")
-        if not (pub_id and slug):
-            continue
+    def latest_release(pub_id, pub):
+        by_date = sorted(releases_by_pub[pub_id], key=lambda r: r.get("historyKey") or 0)
+        return releases.get(pub.get("latestReleaseId")) or (by_date[-1] if by_date else None)
 
-        text_resp = session.get(f"{base}/pubs/{pub_id}/text", headers={"Accept": "application/json"}, timeout=60)
-        plain_text = ""
-        abstract = ""
-        image_url = None
-        if text_resp.ok:
-            raw = text_resp.text
-            m = IMAGE_RE.search(raw)
-            image_url = m.group(0) if m else None
-            try:
-                doc = text_resp.json()
-                plain_text = doc_to_text(doc)
-                abstract = first_paragraph(doc)
-            except Exception:
-                plain_text = ""
-
-        doi = pub.get("doi")
-        link = f"https://doi.org/{doi}" if doi else f"https://oecs.mit.edu/pub/{slug}"
-        authors = authors_from(pub)
-
-        record = {
+    def build(item):
+        pub_id, pub = item
+        release = latest_release(pub_id, pub)
+        if not (release and release.get("contentFile")):
+            return None  # not published
+        content = ASSET_RE.search(release["contentFile"]["$asset"]).group(1)
+        resp = get(session, f"{base}/assets/{content}")
+        resp.encoding = "utf-8"
+        asset_urls = {
+            m.group(1): a.get("originalUrl")
+            for a in release.get("assets") or []
+            if (m := ASSET_RE.search(a.get("$asset") or ""))
+        }
+        abstract, plain_text, image_url = parse_html(resp.text, asset_urls)
+        authors = sorted(
+            (a for a in attributions_by_pub[pub_id] if a.get("isAuthor")), key=lambda a: a.get("order") or 0
+        )
+        names = [users.get(a.get("userId"), {}).get("name") or a.get("name") for a in authors]
+        doi, slug = pub.get("doi"), pub["slug"]
+        return {
             "id": pub_id,
             "slug": slug,
-            "title": pub.get("title"),
-            "authors": authors,
+            "title": pub["title"],
+            "authors": [n for n in names if n],
             "doi": doi,
-            "link": link,
+            "link": f"https://doi.org/{doi}" if doi else f"https://oecs.mit.edu/pub/{slug}",
             "abstract": abstract,
             "image_url": image_url,
             "plain_text": plain_text,
         }
-        (articles_dir / f"{slug}.json").write_text(json.dumps(record, indent=2, ensure_ascii=False))
-        index.append({k: record[k] for k in ("id", "slug", "title", "authors", "doi", "link", "abstract", "image_url")})
-        print(f"  [{i}/{len(pubs)}] {record['title']} — {', '.join(authors) or 'no author'}{' [img]' if image_url else ''}")
 
-    (ROOT / "data" / "index.json").write_text(json.dumps(index, indent=2, ensure_ascii=False))
-    print(f"\nWrote {len(index)} articles to data/index.json")
+    with ThreadPoolExecutor(8) as pool:
+        records = [r for r in pool.map(build, pubs.items()) if r]
+    records.sort(key=lambda r: r["title"].lower())
+    index = [{k: r[k] for k in FIELDS} for r in records]
+    check_against_previous(index)
+
+    articles_dir = ROOT / "data" / "articles"
+    articles_dir.mkdir(parents=True, exist_ok=True)
+    for r in records:
+        (articles_dir / f"{r['slug']}.json").write_text(json.dumps(r, indent=2, ensure_ascii=False))
+    INDEX.write_text(json.dumps(index, indent=2, ensure_ascii=False))
+    print(f"Wrote {len(index)} articles to data/index.json (Underlay version {version})")
 
 
 if __name__ == "__main__":

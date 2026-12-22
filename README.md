@@ -7,12 +7,12 @@ article's figure.
 
 ## How it works
 
-Three decoupled steps. The daily post reads only committed data, so it never
-touches PubPub at post time (PubPub now sits behind Cloudflare, which is what
-broke the original bot).
+Three decoupled steps. The daily post reads only committed data, so it doesn't
+depend on any article API at post time (that is what broke the original bot).
 
-1. **Fetch** — `scripts/fetch_articles.py` logs into PubPub (via `curl_cffi`,
-   which gets past Cloudflare) and writes `data/index.json` (title, authors, DOI,
+1. **Fetch** — `scripts/fetch_articles.py` reads the published collection on
+   [Underlay](https://www.underlay.org), which the live site is also built from
+   (the PubPub API can't be reached from GitHub), and writes `data/index.json` (title, authors, DOI,
    first-paragraph abstract, figure URL) + a full-text cache in `data/articles/`
    (gitignored).
 2. **Summarize** — `scripts/generate_summaries.py` asks Gemini for a one-sentence
@@ -22,7 +22,7 @@ broke the original bot).
    - **Bluesky**: hook + title/author + link + hashtag, single post.
    - **Twitter/X**: same, but link-free (X down-ranks links) with the link in a
      reply.
-   - **Image**: the article's figure, or — for the ~78% without one — a branded
+   - **Image**: the article's figure, or — for the ~74% without one — a branded
      typographic card (`card.js`, title + author + abstract excerpt).
    Records the post in `data/posted.json`.
 
@@ -49,14 +49,14 @@ When happy: `python scripts/generate_summaries.py --force` regenerates all.
   Actions tab to turn off.
 - **`personal_reshare.yml`** — weekly (Fri 14:00 UTC); reshares the latest post
   from your personal accounts. Needs the `PERSONAL_*` secrets; skips if unset.
-- **`refresh.yml`** — manual (`workflow_dispatch`). Re-fetch + re-summarize when
-  OECS publishes new articles. Commits updated data.
-  **Currently fails on GitHub** (Cloudflare challenges the PubPub login there): run the two
-  scripts under "Local use" and commit `data/` instead.
+- **`refresh.yml`** — weekly (Mon 06:00 UTC), or run by hand. Fetches new articles,
+  writes their hooks, and commits the data. If Gemini fails (e.g. no credit), the run
+  fails but new articles are still saved; they post without a hook until a later
+  refresh adds one.
 
 Secrets (repo settings): `BLUESKY_USERNAME`, `BLUESKY_PASSWORD`, `TWITTER_API_KEY`,
 `TWITTER_API_KEY_SECRET`, `TWITTER_ACCESS_TOKEN`, `TWITTER_ACCESS_TOKEN_SECRET`,
-`OECS_ACCOUNT`, `OECS_PASSWORD`, `GEMINI_API_KEY`. Optional for personal reshare:
+`UNDERLAY_TOKEN`, `GEMINI_API_KEY`. Optional for personal reshare:
 `PERSONAL_BLUESKY_USERNAME`, `PERSONAL_BLUESKY_PASSWORD`, `PERSONAL_TWITTER_API_KEY`,
 `PERSONAL_TWITTER_API_KEY_SECRET`, `PERSONAL_TWITTER_ACCESS_TOKEN`,
 `PERSONAL_TWITTER_ACCESS_TOKEN_SECRET`.
@@ -77,7 +77,7 @@ for that platform. `scripts/seed_author_handles.py` pre-fills Bluesky *candidate
 
 ```sh
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
-# credentials in .env (Bluesky/Twitter) and .secrets (OECS/Gemini) — both gitignored
+# credentials in .env (Bluesky/Twitter) and .secrets (Underlay/Gemini) — both gitignored
 
 .venv/bin/python scripts/fetch_articles.py        # refresh article data
 .venv/bin/python scripts/generate_summaries.py     # refresh summaries

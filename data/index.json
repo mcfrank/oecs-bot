@@ -13,6 +13,18 @@
     "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p1529c798-75f7-48ce-8a1a-6d4dab0e01b0/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Figure_1_4ECognition-61784664453939.png"
   },
   {
+    "id": "015cbdf0-f553-4213-9960-d6dab42ca383",
+    "slug": "nl5qjii1",
+    "title": "Abduction",
+    "authors": [
+      "Igor Douven"
+    ],
+    "doi": "10.7551/e2759450.015cbdf0",
+    "link": "https://doi.org/10.7551/e2759450.015cbdf0",
+    "abstract": "Abduction is a mode of reasoning in which reasoners are guided by explanatory considerations. For instance, someone may infer that Jim, a not too bright student, cheated on the exam for which he is known to have been unprepared because cheating best explains why he passed. Experimental evidence shows that people frequently use this type of inference in daily reasoning. Abduction has also been said to occupy a central place in scientific methodology, warranting the acceptance of the best explanation of the available data. At the same time, abduction has been criticized for being either redundant or giving rise to irrational reasoning, the latter critique mostly coming from Bayesian researchers. Much recent work on abduction has gone into clarifying what it actually is, into challenging the Bayesian criticisms directed against abduction, and into defending abduction as an ecologically, rather than universally, rational mode of reasoning.",
+    "image_url": null
+  },
+  {
     "id": "32a49570-936f-4fa0-b170-5b2a7dc3fbcf",
     "slug": "gasxfap5",
     "title": "Acquired Language Disorders",
@@ -85,6 +97,18 @@
     "image_url": null
   },
   {
+    "id": "a8d2f786-4b98-49fd-b2f5-b8c8c592fa5c",
+    "slug": "rkp74t0d",
+    "title": "AI and Education",
+    "authors": [
+      "Shayan Doroudi"
+    ],
+    "doi": "10.7551/e2759450.a8d2f786",
+    "link": "https://doi.org/10.7551/e2759450.a8d2f786",
+    "abstract": "Among both the general public and researchers today, the intersection of artificial intelligence (AI) and education typically brings to mind the various ways in which AI can be used in educational settings. This topic is a focus of intense interest today, as large language models (LLMs) are seen by some as enabling new opportunities in education and by others as introducing new threats to education (e.g., using LLMs for cognitive offloading or cheating). However, AI and education are two fields that have been historically connected in a much deeper way, going back to the early days of AI and cognitive science. AI research can help to understand how people learn and how to thereby improve educational practice; similarly, education may offer insights for how to best study learning in humans and machines, thereby advancing AI.",
+    "image_url": null
+  },
+  {
     "id": "b0757e8d-0354-4d42-b94f-5a388d6948f9",
     "slug": "dtatgf1j",
     "title": "AI Model Evaluation",
@@ -146,6 +170,18 @@
     "image_url": null
   },
   {
+    "id": "fe9529e4-41de-4ad7-be0b-197b99947058",
+    "slug": "xyhzydtg",
+    "title": "Associationism",
+    "authors": [
+      "Robin A. Murphy"
+    ],
+    "doi": "10.21428/e2759450.fe9529e4",
+    "link": "https://doi.org/10.21428/e2759450.fe9529e4",
+    "abstract": "Associationism proposes that most (if not all) animal—including human—understanding, and the ability to act upon that understanding, is the result of learned mental associations. Associations can be thought of as theoretical connections between remembered or imagined experiences. Although associationism may seem a limited psychological perspective on the contents and mechanisms of thought, research suggests it is richer than might be expected. Associations may reflect everything we know: the strength of the learning of an experience, the physical intensity of experience, the summation of similar previous experiences, and the attention devoted to those experiences as well as their perceived value. From these connections, individuals construct an understanding of their environment, helping them understand how things relate to one another, and this provides the data employed to interact, explore, decide, and achieve goals. Associationism explains how a dog acts and learns regarding the sights, smells, and sounds relevant for dinner, just as it does for a person. The goals for a psychological theory of association are threefold. First, they aim to describe the conditions that encourage association formation. Second, they aim to describe the content of those associations, what is remembered and linked in the mind. Third, theories of association aim to explain how associations translate into action. Finally, moving beyond theory to describe the workings of the brain, some associationists attempt to relate the dynamics and content of associations to brain cells (i.e., neurons) and their connections.",
+    "image_url": null
+  },
+  {
     "id": "3ce3f8af-f925-4dcd-8f37-719779cc33ab",
     "slug": "xdqgwrkq",
     "title": "Attention",
@@ -182,18 +218,6 @@
     "image_url": null
   },
   {
-    "id": "c0cec761-8189-4c76-ad6d-cb24351f9acf",
-    "slug": "98iya9su",
-    "title": "Bayesianism",
-    "authors": [
-      "Michael Rescorla"
-    ],
-    "doi": "10.21428/e2759450.c0cec761",
-    "link": "https://doi.org/10.21428/e2759450.c0cec761",
-    "abstract": "Bayesian decision theory is a mathematical model of reasoning and decision-making under uncertain conditions. Proponents of Bayesian decision theory are usually called Bayesians. Their viewpoint is usually called Bayesianism. The Bayesian framework hinges upon two core concepts: subjective probability (a numerical measure of the degree to which an agent believes a hypothesis) and utility (a numerical measure of how much an agent desires an outcome). Bayesians give rules governing the assignment of probabilities to hypotheses, rules governing how to revise probabilities in light of new evidence, and rules governing how to make decisions in light of probabilities and utilities. Through these rules, Bayesians seek a “mathematization of rationality.” Bayesian decision theory originated as a theory of how rational agents should operate, not how they actually operate. Recently, cognitive scientists have used it to describe the actual mental activity of humans and some nonhuman animals. Bayesian cognitive science offers theories of perception, motor control, navigation, causal reasoning, social cognition, language acquisition, and numerous other psychological domains.",
-    "image_url": null
-  },
-  {
     "id": "7b420317-7b9a-45fd-92da-2e6e8ccc7d2e",
     "slug": "lwxmte1p",
     "title": "Bayesian Models of Cognition",
@@ -203,6 +227,18 @@
     "doi": "10.21428/e2759450.7b420317",
     "link": "https://doi.org/10.21428/e2759450.7b420317",
     "abstract": "Bayesian models of cognition explain aspects of human behavior as a result of rational probabilistic inference. In particular, these models make use of Bayes’ rule, which indicates how rational agents should update their beliefs about hypotheses in light of data. Bayes’ rule provides an optimal solution to inductive problems for which the observed data are insufficient to distinguish between hypotheses. Since many of the things that human minds need to do involve inductive problems–—from identifying the structure of the world based on limited sensory data to inferring what other people think based on their behavior–—Bayesian models have broad applicability within cognitive science. Being able to identify what a rational agent would do in these situations provides a way to explain why people might act similarly, and is a tool for exploring the implicit assumptions underlying human behavior. In particular, Bayesian models make it easy to explore the inductive biases that inform people’s inferences, being those factors other than the data that guide people in selecting one hypothesis over another.",
+    "image_url": null
+  },
+  {
+    "id": "c0cec761-8189-4c76-ad6d-cb24351f9acf",
+    "slug": "98iya9su",
+    "title": "Bayesianism",
+    "authors": [
+      "Michael Rescorla"
+    ],
+    "doi": "10.21428/e2759450.c0cec761",
+    "link": "https://doi.org/10.21428/e2759450.c0cec761",
+    "abstract": "Bayesian decision theory is a mathematical model of reasoning and decision-making under uncertain conditions. Proponents of Bayesian decision theory are usually called Bayesians. Their viewpoint is usually called Bayesianism. The Bayesian framework hinges upon two core concepts: subjective probability (a numerical measure of the degree to which an agent believes a hypothesis) and utility (a numerical measure of how much an agent desires an outcome). Bayesians give rules governing the assignment of probabilities to hypotheses, rules governing how to revise probabilities in light of new evidence, and rules governing how to make decisions in light of probabilities and utilities. Through these rules, Bayesians seek a “mathematization of rationality.” Bayesian decision theory originated as a theory of how rational agents should operate, not how they actually operate. Recently, cognitive scientists have used it to describe the actual mental activity of humans and some nonhuman animals. Bayesian cognitive science offers theories of perception, motor control, navigation, causal reasoning, social cognition, language acquisition, and numerous other psychological domains.",
     "image_url": null
   },
   {
@@ -234,7 +270,9 @@
     "id": "3d8f2887-5482-4353-bbb6-9fdc9008f7e4",
     "slug": "ydxr9tvu",
     "title": "Bodily Sensations",
-    "authors": [],
+    "authors": [
+      "Frédérique de Vignemont"
+    ],
     "doi": "10.21428/e2759450.3d8f2887",
     "link": "https://doi.org/10.21428/e2759450.3d8f2887",
     "abstract": "To some degree, the body is one object among others, but intuitively our awareness of it is not like the awareness of any other object. Yet, to specify exactly what is meant by this is relatively difficult. We have an internal access to it through a range of sensory channels specifically tuned to the body, giving rise to a vast range of bodily sensations. We feel cold, hungry, or tensed. We feel our arms stretched and our respiration accelerating. We feel the itchiness of the scarf and the resistance of the table. Only in recent history have these sensations become an object of sustained experimental investigation in cognitive science. Recent findings have revealed three key features of bodily awareness. First, the brain exploits multiple sources of information that are integrated together into unified internal models of the body, or bodily representations. Second, bodily representations are shaped by their functional use, whether for conscious perception (body image) or for action (body schema). Third, we typically experience our body as our own (sense of ownership), but we can also embody external objects, including tools, and, conversely, experience a part of our body as alien. The crucial question then is: What are the sensory, agentive, and affective requirements for the sense of ownership?",
@@ -608,6 +646,30 @@
     "image_url": null
   },
   {
+    "id": "20e2f409-d06f-427d-814b-1d8d30691bd9",
+    "slug": "8tkz4eis",
+    "title": "Deductive Reasoning",
+    "authors": [
+      "Ruth M.J. Byrne"
+    ],
+    "doi": "10.21428/e2759450.20e2f409",
+    "link": "https://doi.org/10.21428/e2759450.20e2f409",
+    "abstract": "An enduring question that has preoccupied humankind for centuries is whether humans are rational beings. Are people capable of abstract hypothetical thought, and can they reason well from the information available to them to infer a good conclusion? When people reason deductively, they try to reach a conclusion that must be true provided the information on which it is based is true. Experiments have been carried out on a wide variety of deductive inferences, and conditional inferences are one of the most commonly studied. People find some conditional inferences easy to make and others very difficult. Their mistakes are informative about the sorts of mental representations and cognitive processes that they rely on to make inferences.",
+    "image_url": null
+  },
+  {
+    "id": "5ce039d8-534b-4c32-9d92-72af039e38e5",
+    "slug": "2u16ljco",
+    "title": "Degrees of Consciousness",
+    "authors": [
+      "Andrew Y. Lee"
+    ],
+    "doi": "10.7551/e2759450.5ce039d8",
+    "link": "https://doi.org/10.7551/e2759450.5ce039d8",
+    "abstract": "An entity is conscious, in the phenomenal sense, just in case there is something it is like to be that entity, meaning it has first-person experiences. Whether consciousness comes in degrees is a matter of whether some creatures (or mental states) are more or less conscious than others. For example, if humans are more conscious than fish, or if high-arousal states are more conscious than drowsy states, then consciousness comes in degrees. The question of whether consciousness comes in degrees arises across cognitive science—in the clinical assessment of disorders of consciousness, in research on animal and infant minds, and in debates about artificial consciousness. Yet there is no consensus on whether consciousness does in fact come in degrees. There is even controversy over whether the very idea of degrees of consciousness is coherent. Making progress requires disentangling degrees of consciousness from several nearby ideas, including vagueness, continuity, and multidimensionality.",
+    "image_url": null
+  },
+  {
     "id": "e2c0ca66-c45d-4a0a-b8a5-10b6f5a340a7",
     "slug": "z58iw4gy",
     "title": "Delusion",
@@ -618,6 +680,18 @@
     "link": "https://doi.org/10.21428/e2759450.e2c0ca66",
     "abstract": "Delusions are beliefs of interest to researchers in cognitive science, psychiatry, psychology, and philosophy. They are formed on the basis of evidence that do not properly support their content and that are resistant to counterevidence. Often these beliefs have contents that are bizarre, and they can impair a person’s functioning by prompting anxiety or distress. For example, suppose that Fred believes his wife has been replaced by an imposter (Capgras delusion), or Claire believes that she has ceased existing (Cotard delusion), or Mohammed believes that his arm is being controlled by alien forces (delusion of control). This characterization is not intended to give necessary and sufficient conditions or to capture all and only delusions. Indeed, there are numerous debates about the nature of delusions: whether delusions are beliefs, what the content of delusions might be, how delusions are formed and maintained, how these processes interact with social factors, and the epistemic standing of people with delusions. The oddity of delusions makes them a useful test case for a wide range of topics currently studied by cognitive scientists.",
     "image_url": null
+  },
+  {
+    "id": "b685c075-5479-47ce-9f8a-56016dc6356e",
+    "slug": "ob3n405x",
+    "title": "Depiction",
+    "authors": [
+      "Robert Briscoe"
+    ],
+    "doi": "10.21428/e2759450.b685c075",
+    "link": "https://doi.org/10.21428/e2759450.b685c075",
+    "abstract": "Pictures are puzzling. On the one hand, there is the fact of pictorial diversity: pictures are artifacts produced for a diverse range of purposes, using a variety of methods and materials, and exemplifying many different styles. On the other hand, there is general agreement, at least among philosophers, that depiction is a functional kind. Whether an artifact is a picture depends, broadly speaking, on the way it is used, on how intended viewers are supposed to interpret or respond to it. This suggests that there may be theoretically interesting unity beneath the apparent diversity. But what function do different types of pictures characteristically perform? What is essential to picturing? One starting point is the idea that depiction, unlike language, is a distinctively visual form of representation. To interpret a photograph of an object, for example, you need to see it, and what you understand, when you look at the photograph, concerns the way the depicted object visually appears (or appeared) relative to a certain spatial point of view. Neither of these things need be true of a description of an object. The idea that pictures are distinctively visual representations, although intuitive, has been developed in a variety of competing ways. In particular, there is room for debate concerning both the respects in which depiction is distinctively visual as well as the relevant notion of representation.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pb685c075-5479-47ce-9f8a-56016dc6356e/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/panel-of-the-horses-chauvet-cave-replica-6349-01783546324970.jpg"
   },
   {
     "id": "46da0cd7-0be7-4c3f-8193-379a283b4577",
@@ -656,18 +730,6 @@
     "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p50749b98-0c3c-4081-bd37-18a4ee06296f/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Figure1-distributional_semantics_oecs_R1-31780512489793.png"
   },
   {
-    "id": "f40b8e0e-9624-487c-9e27-e358fe43b2b6",
-    "slug": "mvqjzy1w",
-    "title": "The Drift Diffusion Model",
-    "authors": [
-      "Ian Krajbich"
-    ],
-    "doi": "10.21428/e2759450.f40b8e0e",
-    "link": "https://doi.org/10.21428/e2759450.f40b8e0e",
-    "abstract": "The drift diffusion model (DDM) is an account of how binary decisions are made based on noisy pieces of information. Noisy information is translated into evidence favoring one option or the other and accumulated until there is sufficient net evidence favoring an option, akin to a tug-of-war. The DDM explains both the degree of choice consistency/accuracy and the time that it takes to make decisions. In cases in which one option is clearly favored over the other, evidence consistently points in the same direction, and the resulting choices are quick and consistent. In cases in which the options are similarly supported, choices are slow and inconsistent. The DDM explains the speed–accuracy trade-off because demanding more net evidence leads to more accurate/consistent decisions but also requires more time. The DDM has several important properties. Under reasonable assumptions, it is an optimal decision-making procedure—for a desired accuracy, it minimizes the average reaction time (RT). It provides an accurate account of choice and RT data across a wide variety of domains, including perception, memory, and preference. Finally, it is supported by neuroscience research showing that choice-related neural activity rises noisily until a constant threshold is reached, prompting a choice.",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf40b8e0e-9624-487c-9e27-e358fe43b2b6/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/simple_DDM_animate-01781733088200.gif"
-  },
-  {
     "id": "6ebfd2ab-4897-4c14-9140-d7334ea1f02f",
     "slug": "v1h2ywu7",
     "title": "Dyslexia",
@@ -702,7 +764,7 @@
     "doi": "10.21428/e2759450.bd18e60f",
     "link": "https://doi.org/10.21428/e2759450.bd18e60f",
     "abstract": "Economic games enable the study of individual decisions in a social dilemma in which the interest of the group and the individual are in conflict. The simplest economic game is the prisoner’s dilemma: Two players each decide simultaneously to cooperate or not with the other player. They achieve the highest joint gain if both cooperate. If one cooperates and the other defects, the defector gains most and the cooperator least. If both defect, they jointly gain less than had they both cooperated—hence the dilemma. The most famous social dilemma is the tragedy of the commons. It states that a public resource will be overused whenever people have free access. Eventually, the resource will collapse, causing a tragedy for all. The economic game mimicking this social dilemma is the public goods game, in which each member of a group contributes anonymously to a fund that will be doubled and redistributed among all group members irrespective of their contribution. Not contributing gains the individual the most but induces others to join free-riding until nobody contributes. Some examples are cattle overgrazing common pastures and the global carbon dioxide output that causes climate change. There are economic games mimicking other social dilemmas.",
-    "image_url": null
+    "image_url": "https://assets.pubpub.org/efn2az79/Screenshot 2025-12-08 at 1.10.28 PM-61765217452268.png"
   },
   {
     "id": "f01fd0e5-6511-46f0-bda7-eff9e47ed6cd",
@@ -727,7 +789,7 @@
     "doi": "10.21428/e2759450.112fbf72",
     "link": "https://doi.org/10.21428/e2759450.112fbf72",
     "abstract": "Prospection is an umbrella term for the many types of future-oriented cognition humans engage in and is studied across different subdisciplines of cognitive science. Within cognitive psychology and neuroscience, for example, the focus has been on episodic future thinking: the capacity to imagine specific events that the self may experience in future. Findings from neuroimaging and patient studies demonstrate the close link between episodic future thinking and episodic memories of past experiences. Both abilities rely on the same common core brain network, although episodic future thinking engages many of these brain regions to a greater degree than remembering the past. The constructive episodic simulation hypothesis attributes this increased activation to additional cognitive demands when imagining the future, namely recombining details from episodic memories of past experiences into novel scenarios. Understanding the processes that support episodic future thinking has important theoretical and applied implications.",
-    "image_url": null
+    "image_url": "https://assets.pubpub.org/tqp3szgl/Addis Schacter_Figure1-21752170960858.jpeg"
   },
   {
     "id": "c9a5f080-5bc3-4c80-9286-33661597bd5c",
@@ -763,18 +825,6 @@
     "doi": "10.21428/e2759450.6b32d916",
     "link": "https://doi.org/10.21428/e2759450.6b32d916",
     "abstract": "Experimental philosophy, broadly understood, is the empirical study of empirical questions that are philosophically significant. More narrowly understood, it is the empirical study of philosophically significant concepts, such as the concepts of knowledge or causation, and judgments, such as the so-called Gettier intuition (the judgment that one does not acquire knowledge if one forms a true judgment by luck). While the methods of experimental philosophy were originally drawn from experimental psychology, experimental philosophers have recently broadened their toolbox by including qualitative interviews, ethnographic methods, text analysis, and citation analysis. The scope of experimental philosophy has also been broadened in recent years, and it has transformed itself into a thriving interdisciplinary endeavor.",
-    "image_url": null
-  },
-  {
-    "id": "7f2d7559-7f0d-4dcf-9dee-c472db71f977",
-    "slug": "z7lx4w72",
-    "title": "The Extended Evolutionary Synthesis",
-    "authors": [
-      "Eva Jablonka"
-    ],
-    "doi": "10.21428/e2759450.7f2d7559",
-    "link": "https://doi.org/10.21428/e2759450.7f2d7559",
-    "abstract": "The extended evolutionary synthesis (EES) is a 21st century version of evolutionary theory according to which developmental processes, including memory and learning, play a crucial role in heredity and evolution alongside processes of Darwinian selection. The role of the activities of organisms and the development-led evolution of their behaviors and cognition are central to the EES explanatory framework.",
     "image_url": null
   },
   {
@@ -826,18 +876,6 @@
     "image_url": null
   },
   {
-    "id": "e4bf505d-63e2-403d-b492-492533f8981c",
-    "slug": "my8vpqih",
-    "title": "The Free Energy Principle",
-    "authors": [
-      "Maxwell J. D. Ramstead"
-    ],
-    "doi": "10.21428/e2759450.e4bf505d",
-    "link": "https://doi.org/10.21428/e2759450.e4bf505d",
-    "abstract": "The free energy principle is a mathematical principle that describes how interacting objects or “things” (defined in a specific way) change or evolve over time. In this context, a thing is a set of states that can be meaningfully distinguished from other such things (e.g., particle, person, or population), both in the sense that there exists a boundary that separates that thing from other things, and also, through which it is able to interact with other such things. The free energy principle states that things, so defined (as sets of states that are separable from—but coupled to—other things) will look as if they track each other, by virtue of being separable but coupled. That things “track” each other means that they look to an external observer as if they carry information (or encode probabilistic beliefs) about each other. Mathematically, the free energy principle allows researchers to write down equations that describe the change of systems over time. This leads to a new family of mechanics, akin to classical and quantum mechanics, called Bayesian mechanics. In Bayesian mechanics, the time evolution of things minimizes a quantity called variational free energy, which is a function of probabilistic beliefs about the world that can be read in terms of self-information, surprisal, in information theory or Bayesian model evidence, marginal likelihood, in statistics. In summary, the free energy principle says that if something exists, then its dynamics must minimize variational free energy.",
-    "image_url": null
-  },
-  {
     "id": "dd89f27c-4dc5-42aa-af61-ba9dcb0ae441",
     "slug": "04xkf1kl",
     "title": "Free Will",
@@ -859,7 +897,7 @@
     ],
     "doi": "10.21428/e2759450.ff10c6af",
     "link": "https://doi.org/10.21428/e2759450.ff10c6af",
-    "abstract": "Generative models are statistical models that learn to generate data samples following the probability distribution p(x) of data x. For example, a generative model trained on cat images could learn to produce new photos of cats. A useful variant, conditional generative models, can further take instructions c and create data according to the distribution p(x\\mid c) in its conditional form. For example, given the instruction, “Make me a video of kids playing on a beach at sunset,” a text-conditioned video generative model produces videos corresponding to this description. Generative models are distinguished from other kinds of machine learning models by two properties. First, their output is high dimensional and structured—in other words, it is something that we would call “data” rather than a label or a decision. Examples include text, images, videos, weather patterns, and more. Second, the mapping from input instructions to outputs is one-to-many. Many photos match the text instruction “a beach at sunset,” and the model should be able to output the entire distribution of possibilities. Generative models are widely used in computer vision, natural language processing, and machine learning. In cognitive science, probabilistic generative models are commonly used as priors for Bayesian models of perception and cognition.",
+    "abstract": "Generative models are statistical models that learn to generate data samples following the probability distribution p(x) of data x. For example, a generative model trained on cat images could learn to produce new photos of cats. A useful variant, conditional generative models, can further take instructions c and create data according to the distribution p(x∣c) in its conditional form. For example, given the instruction, “Make me a video of kids playing on a beach at sunset,” a text-conditioned video generative model produces videos corresponding to this description. Generative models are distinguished from other kinds of machine learning models by two properties. First, their output is high dimensional and structured—in other words, it is something that we would call “data” rather than a label or a decision. Examples include text, images, videos, weather patterns, and more. Second, the mapping from input instructions to outputs is one-to-many. Many photos match the text instruction “a beach at sunset,” and the model should be able to output the entire distribution of possibilities. Generative models are widely used in computer vision, natural language processing, and machine learning. In cognitive science, probabilistic generative models are commonly used as priors for Bayesian models of perception and cognition.",
     "image_url": "https://assets.pubpub.org/gdy4396k/fig1-71737747188063.png"
   },
   {
@@ -895,7 +933,7 @@
     ],
     "doi": "10.21428/e2759450.441037e5",
     "link": "https://doi.org/10.21428/e2759450.441037e5",
-    "abstract": "Co-speech gesture is a form of bodily communication primarily involving the hands and arms to convey a message. These gestures enrich the conventional format of spoken words by embodying thoughts in ways that speech cannot (). To illustrate, imagine describing how to tie a shoe while gesturing. Notice how the words in this description conform to standard rules and bear no resemblance to their meaning, while the gestures physically simulate the actual act. Iconic gestures, like in this example, visually and spatially communicate meaning. Other prominent types of gesture include deictics, which involve manual points that connect speech to context, and beats, characterized by rhythmic hand and arm movements that emphasize words and phrases. Unlike conventional sign languages, co-speech gestures require speech to fully convey their meaning. Together, speech and gesture serve not only to clarify intentions and aid listener comprehension but also to assist the speaker in organizing thought and managing cognitive resources.",
+    "abstract": "Co-speech gesture is a form of bodily communication primarily involving the hands and arms to convey a message. These gestures enrich the conventional format of spoken words by embodying thoughts in ways that speech cannot (McNeill, 1992). To illustrate, imagine describing how to tie a shoe while gesturing. Notice how the words in this description conform to standard rules and bear no resemblance to their meaning, while the gestures physically simulate the actual act. Iconic gestures, like in this example, visually and spatially communicate meaning. Other prominent types of gesture include deictics, which involve manual points that connect speech to context, and beats, characterized by rhythmic hand and arm movements that emphasize words and phrases. Unlike conventional sign languages, co-speech gestures require speech to fully convey their meaning. Together, speech and gesture serve not only to clarify intentions and aid listener comprehension but also to assist the speaker in organizing thought and managing cognitive resources.",
     "image_url": null
   },
   {
@@ -995,18 +1033,6 @@
     "image_url": null
   },
   {
-    "id": "ffa13e9c-415f-4f3b-91fb-5ab18e395d77",
-    "slug": "3l7ij1tb",
-    "title": "Infant-Directed Speech",
-    "authors": [
-      "Eon-Suk Ko"
-    ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/3l7ij1tb",
-    "abstract": "When communicating with infants, we use infant-directed speech, a specialized way of speaking characterized by a higher pitch, exaggerated intonation, short utterances, and frequent repetition. The language tends to be grammatically simpler, and the vocabulary is often tailored to topics relevant to the child’s world. Sometimes referred to as “baby talk,” this kind of speech is not just playful but conveys emotional warmth and supports early language acquisition. Across many cultures, infants consistently show a preference for infant-directed speech over the speech adults use with one another, and this preference appears to promote greater attention and learning. As children develop, caregivers subtly tune their speech, reducing prosodic exaggeration and increasing linguistic complexity in response to children’s growing perceptual and cognitive abilities. Thus, infant-directed speech serves both as a cue for social connection and as a learning environment that adapts to developmental change.",
-    "image_url": null
-  },
-  {
     "id": "01294143-9e2a-4db9-b47b-00e12a4145e5",
     "slug": "fe4h89g7",
     "title": "Infant Consciousness",
@@ -1028,6 +1054,18 @@
     "doi": "10.21428/e2759450.fe697b8a",
     "link": "https://doi.org/10.21428/e2759450.fe697b8a",
     "abstract": "Perception is the set of processes by which organisms interpret and organize sensory information to understand the world and plan appropriate actions across different scenarios. This involves receiving input through the sensory systems (including vision, audition, touch, taste, and smell) and making sense of it based on prior knowledge and context. Innovative studies have revealed that sensory systems begin to develop before birth. Vision in newborns is partially organized, and coordinated perception-action systems, such as hearing and head turning, show early functionality. Basic functions of audition, olfaction, and touch are operational at birth. More complex processes such as intermodal perception—integrating information from multiple senses, such as vision and audition—are less functional at birth and improve rapidly during infancy.",
+    "image_url": null
+  },
+  {
+    "id": "ffa13e9c-415f-4f3b-91fb-5ab18e395d77",
+    "slug": "3l7ij1tb",
+    "title": "Infant-Directed Speech",
+    "authors": [
+      "Eon-Suk Ko"
+    ],
+    "doi": null,
+    "link": "https://oecs.mit.edu/pub/3l7ij1tb",
+    "abstract": "When communicating with infants, we use infant-directed speech, a specialized way of speaking characterized by a higher pitch, exaggerated intonation, short utterances, and frequent repetition. The language tends to be grammatically simpler, and the vocabulary is often tailored to topics relevant to the child’s world. Sometimes referred to as “baby talk,” this kind of speech is not just playful but conveys emotional warmth and supports early language acquisition. Across many cultures, infants consistently show a preference for infant-directed speech over the speech adults use with one another, and this preference appears to promote greater attention and learning. As children develop, caregivers subtly tune their speech, reducing prosodic exaggeration and increasing linguistic complexity in response to children’s growing perceptual and cognitive abilities. Thus, infant-directed speech serves both as a cue for social connection and as a learning environment that adapts to developmental change.",
     "image_url": null
   },
   {
@@ -1077,18 +1115,6 @@
     "link": "https://doi.org/10.21428/e2759450.2aa90758",
     "abstract": "Intelligence is a broad term, and the nature of human (and nonhuman) intelligence continues to be debated. Remembering information, understanding context and meaning, mentally manipulating objects, retrieving and applying knowledge learned from experience, and solving abstract problems in novel ways are all aspects of intelligence. Most scientific work on intelligence has focused on devising ways to test how quickly, accurately, and flexibly people can do these mental tasks and on understanding individual differences in performance on those tests. Intelligence is not a synecdoche for all human talent, but it does make a difference for people’s school grades, job performance, physical health, and even how long they live. In the modern psychological study of intelligence, there is some consensus about the broad dimensions of intelligence and how they change over the lifespan, but there are still controversies and questions regarding the interpretation of intelligence test scores and their heritability. Research on intelligence is deeply connected with research on cognition in machines and nonhuman animals.",
     "image_url": "https://assets.pubpub.org/eydu2en5/61752862316605.jpg"
-  },
-  {
-    "id": "e3df24b2-6b7f-4236-b2d8-820c0f680d40",
-    "slug": "h07kwvxo",
-    "title": "The Interaction Engine",
-    "authors": [
-      "Stephen C. Levinson"
-    ],
-    "doi": "10.21428/e2759450.e3df24b2",
-    "link": "https://doi.org/10.21428/e2759450.e3df24b2",
-    "abstract": "The interaction engine is a label for the specialized capacities involved in human social interaction. The interaction engine comprises a suite of specific abilities that enable communication, for example, the capacity for rapid conversational turn-taking using multimodal signals, with systematic contingency between initiating signal and response—in which that contingency is often inference based rather than conventional in character. The properties of informal interaction subsumed within the broader “interaction engine” label appear to be largely universal, in contrast to the diversity of languages and many other aspects of social behavior. They seem to provide a platform that makes it possible for children to acquire their particular language and culture.",
-    "image_url": null
   },
   {
     "id": "6673bc2b-aec0-4576-912d-a87c37fcf7e5",
@@ -1163,6 +1189,18 @@
     "image_url": "https://assets.pubpub.org/9o43rmt6/iterated-learning_fig1-11748447780905.png"
   },
   {
+    "id": "42e071e9-e62e-42c7-b160-ae4674e53f59",
+    "slug": "hiaxe7jh",
+    "title": "Joint Action",
+    "authors": [
+      "Natalie Sebanz"
+    ],
+    "doi": "10.7551/e2759450.42e071e9",
+    "link": "https://doi.org/10.7551/e2759450.42e071e9",
+    "abstract": "When two or more agents coordinate their actions to bring about a change in the environment, they perform a joint action. Prominent examples include taking a walk together, painting a house, moving furniture, or cooking together. The ability to engage in joint action is also crucial for many social interactions involving a high level of skills, be it making music together, performing joint surgery, dancing, or playing team sports. Cognitive science research on joint action has focused on the behavioral, cognitive, and neural mechanisms that enable individuals to form mental representations of each other’s contributions, to predict each other’s actions, and to coordinate their actions in time. This work has contributed to our understanding of how individual perception, action, and cognition are modulated in the service of joint action as well as revealing how processes underlying joint action interact with other social cognitive abilities. Current research aims to expand our understanding of joint action by studying real-world interactions, the role of interbrain synchronization, and interactions within larger groups. Joint action research is important for cognitive science because it contributes to our understanding of the social mind as well as advancing the development of human–robot interaction.",
+    "image_url": null
+  },
+  {
     "id": "40bf93ad-44ed-4524-ae14-cc28c1ab9d09",
     "slug": "ho9e9c80",
     "title": "Language",
@@ -1196,19 +1234,6 @@
     "doi": "10.21428/e2759450.34857b04",
     "link": "https://doi.org/10.21428/e2759450.34857b04",
     "abstract": "The study of language evolution aims to uncover why language is the way it is and how it came to be that way. Answering these questions is difficult because the typical methods for studying the evolution of a trait—by tracing anatomical changes in the fossil record or by comparing the behavior of living species—do not straightforwardly apply to language. Because language does not fossilize, the paleontological record provides no direct evidence on its evolution. Comparison with other species is also complicated; human language appears to have several unique properties when compared to other animal communication systems, including productivity (the ability to invent new words and combine them in novel ways) and displacement (the ability to talk about things that are remote in time and place). Despite these obstacles, considerable progress has been made over the past decades by bringing together evidence across different areas of research from psycholinguistics and computational modeling to comparative psychology and cultural evolution. This work has highlighted the importance of cultural transmission in the evolution of language, while controversies still abound regarding what kind of biological adaptations were necessary for language to emerge.",
-    "image_url": null
-  },
-  {
-    "id": "79b53c0b-fc8d-4246-b4f5-0063518042a4",
-    "slug": "64sucmct",
-    "title": "The Language of Thought Hypothesis",
-    "authors": [
-      "Nicolas Porot",
-      "Eric Mandelbaum"
-    ],
-    "doi": "10.21428/e2759450.79b53c0b",
-    "link": "https://doi.org/10.21428/e2759450.79b53c0b",
-    "abstract": "The language of thought hypothesis is a thesis about the structure of mental representations. It is an example of the computational–representational theory of mind, according to which much of cognition consists in formal computations over mental representations. What distinguishes the language of thought hypothesis from other such theories is the idea that mental representations share core features with formal languages. The language of thought hypothesis states that thinking is the transformation of mental representations in a language of thought, in which most of what we call “thinking” is in fact inferences performed over sentences in the language. The language of thought is not a natural language, such as Spanish or Haitian Creole. It is a formal language, comparable to the machine language of a computer or formal languages of logic. The language of thought is often claimed to be innate, universal, and pivotal in learning, and it is implicated in processes such as natural language acquisition. However, it is also compatible with learning and reasoning in nonlinguistic creatures as well as in mental processes seemingly unconnected to language such as perception and motor control.",
     "image_url": null
   },
   {
@@ -1395,18 +1420,6 @@
     "image_url": null
   },
   {
-    "id": "3614036a-c8f1-4c04-a987-18e5bb1f7d04",
-    "slug": "7fjwb5k3",
-    "title": "The Mind-Body Problem",
-    "authors": [
-      "Tim Crane"
-    ],
-    "doi": "10.21428/e2759450.3614036a",
-    "link": "https://doi.org/10.21428/e2759450.3614036a",
-    "abstract": "The mind–body problem is the problem of explaining how our minds are related to our bodies and to the rest of the material world. It is obvious that our experiences and thoughts, feelings, and emotions are closely connected to our bodies and brains. But what exactly is the nature of this connection? Is your mind simply identical with your brain and central nervous system? Physicalism or materialism says yes. Dualism and idealism say no; dualism says that mind and matter are two fundamentally different kinds of thing, whereas idealism says that reality is ultimately mental in nature. The mind–body problem really consists of two subproblems. The first is the problem of causal interaction, primarily a problem for dualism: If mind and matter are such different things, then how can minds have effects in the material world? The second is the problem of consciousness, primarily a problem for physicalism: How can consciousness simply be something material, since it seems so unlike everything else in the physical world? Taken together, these two subproblems in effect form a dilemma: If the mind is not physical, then how is mental causation possible? But if the mind is physical, then how should consciousness be explained?",
-    "image_url": null
-  },
-  {
     "id": "bfd2f9b7-98f2-4c2a-a8ba-83f4a98a82a5",
     "slug": "tuj66qxb",
     "title": "Mirror Neurons",
@@ -1417,6 +1430,18 @@
     "link": "https://doi.org/10.21428/e2759450.bfd2f9b7",
     "abstract": "Mirror neurons are a class of neurons that respond when an individual performs a motor act (such as grasping) and when that individual observes another performing the same act, suggesting a direct link between action and perception. Initially discovered in macaques and later identified in humans, these neurons have been posited as fundamental to action understanding and social cognition. Their discovery has inspired hypotheses regarding the mechanisms underlying empathy, imitation, and language and reshaped cognitive scientists’ view of the motor system.",
     "image_url": null
+  },
+  {
+    "id": "fcf12eb2-f391-4b52-8c6f-cc0b9518b56e",
+    "slug": "71shv0bk",
+    "title": "Model Fitting",
+    "authors": [
+      "Julia M. Haaf"
+    ],
+    "doi": "10.7551/e2759450.fcf12eb2",
+    "link": "https://doi.org/10.7551/e2759450.fcf12eb2",
+    "abstract": "Model fitting is the process of determining the values of parameters of a statistical model that are optimal for capturing patterns of a given dataset. In cognitive science, statistical models are used to describe and explain human behavior, such as choices or response times, using unknown parameters. These parameters are mathematical variables that describe certain characteristics of the model such as the mean and variability of response times. Models are fit to behavioral data by estimating the values of these unknown parameters such that the data are described as accurately as possible. The criterion used to assess what “accurate fit” means depends on the estimation algorithm. The goal of model fitting is to better understand the nature of cognitive processes and, in many cases, to compare different models that relate to competing theoretical accounts.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pfcf12eb2-f391-4b52-8c6f-cc0b9518b56e/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/hist_dat-01793143108300.png"
   },
   {
     "id": "afbd5860-d526-4a7b-8e74-d1e964bd919a",
@@ -1722,6 +1747,18 @@
     "image_url": null
   },
   {
+    "id": "ac0b2c11-5b12-4675-b1a6-2a512e7b5d74",
+    "slug": "qf5f7ox3",
+    "title": "Perceptual Constancy",
+    "authors": [
+      "E. J. Green"
+    ],
+    "doi": "10.21428/e2759450.ac0b2c11",
+    "link": "https://doi.org/10.21428/e2759450.ac0b2c11",
+    "abstract": "Perceptual constancy refers to the ability to perceive the same worldly property despite variation in patterns of stimulation received at the sense organs. For example, as you view a penny at various slants, it continues to appear circular despite changes in the shape of the image it projects onto the retina. Likewise, when you perceive a white wall under uneven illumination, you perceive the wall as uniformly white despite variation in the intensity of the light that different parts of the wall supply to the eyes. Perceptual constancy thus involves a type of stability in the outputs of perceptual systems (perceptual representations of objects or properties in the environment) despite variation in their inputs (patterns of proximal stimulation).",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pac0b2c11-5b12-4675-b1a6-2a512e7b5d74/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Perceptual_Constancy_fig_1-01789072369833.png"
+  },
+  {
     "id": "4481de80-63d9-42a2-87ee-0ef098143df8",
     "slug": "chnh9r1z",
     "title": "Perceptual Learning",
@@ -1780,6 +1817,18 @@
     "doi": "10.21428/e2759450.454c0c20",
     "link": "https://doi.org/10.21428/e2759450.454c0c20",
     "abstract": "Play can loosely be defined as the willing pursuit of seemingly unnecessary costs in pursuit of idiosyncratic ends. It is an intrinsically motivated, intentional behavior characteristic of, although not limited to, the young of many species. Any answer to the question, “Why do humans and other animals play?” other than “because it’s fun” would seem to miss the point of play altogether. However, although it is clear that play is rewarding, its function remains in dispute. Early attempts to explain behavior in terms of positive or negative environmental outcomes failed to account for why animals would pursue costly actions in the absence of external rewards. Subsequent accounts have variously characterized play with respect to both noncognitive ends (e.g., a side effect of other evolutionarily important behaviors or a route to social bonding) and cognitive ones (e.g., a way for juveniles to develop skills important in adulthood or a means of gaining information both about the world and the organisms’ own abilities). Humans may also find it rewarding to create new problems and plans, even when they may not lead to solutions or achievable outcomes.",
+    "image_url": null
+  },
+  {
+    "id": "944f88c7-7b5e-4fb8-b05b-8a6641b6943f",
+    "slug": "hmzfuqou",
+    "title": "Predictive Processing",
+    "authors": [
+      "Jakob Hohwy"
+    ],
+    "doi": "10.7551/e2759450.944f88c7",
+    "link": "https://doi.org/10.7551/e2759450.944f88c7",
+    "abstract": "Predictive processing is a broad theoretical framework for explaining mind and cognition. According to this framework, agents have internal models of their likely environment and bodily states; they use this model to generate expectations for what their sensory observations should be, which they can compare to their actual observations, using the mismatch to update their perceptual beliefs about the state of the world. Agents can also use their model to guide action by using the model to generate observations they prefer to receive and selectively sampling the world until they do receive them. For example, an agent prefers to be on the other side of the road and uses their internal model of roads and cars to generate the proprioceptive and visual observations they would expect to receive if they were to walk to the other side; they start walking so those expected observations can occur, and they begin to receive their expected proprioceptive observations. However, looking to the side, they receive unexpected visual observations from a speeding car that cause them to update their perceptual beliefs and generate new expected observations; they turn back and plan a new course of action. In this predictive process, the main burden for the agent is on how they structure, update, and simplify their internal model over time. Predictive processing is an influential paradigm in cognitive science and many other academic disciplines which is used to explain and unify perception, attention, and decision-making. Predictive processing is employed as an interpretative lens on an extraordinarily wide range of perceptual and cognitive phenomena.",
     "image_url": null
   },
   {
@@ -1890,6 +1939,18 @@
     "link": "https://doi.org/10.21428/e2759450.36d1ca92",
     "abstract": "Reinforcement learning (RL) refers to a process in which an agent (biological or artificial) learns how to behave in its environment by using a simple type of information: reinforcers, which index how good or bad something is. The term RL is used by multiple scientific communities to cover different but overlapping concepts. In cognitive science, RL typically describes how animals, including humans, learn to make choices that maximize rewards and minimize punishments in the aggregate. In artificial intelligence, RL refers to a class of learning environments and algorithms that agents can use to solve them, optimizing their long-term rewards, often expressed as expected cumulative future discounted rewards. In neuroscience, the RL circuit describes a specific brain network that integrates reward information to influence future choices beneficially. Cognitive RL behavior is often modeled with RL algorithms and is dependent on the brain’s RL circuit. However, other non-RL algorithms and non-RL neural processes are also essential to explaining how animals, in particular humans, learn efficiently from rewards and punishments. RL in the context of cognitive sciences is best considered as a mixture of multiple processes above and beyond RL in neuroscience and RL in artificial intelligence.",
     "image_url": null
+  },
+  {
+    "id": "f8aaf0f1-a00c-463c-a921-9475a029c4e7",
+    "slug": "939qdsx6",
+    "title": "Risk and Uncertainty",
+    "authors": [
+      "Uma R. Karmarkar"
+    ],
+    "doi": "10.7551/e2759450.f8aaf0f1",
+    "link": "https://doi.org/10.7551/e2759450.f8aaf0f1",
+    "abstract": "Risk can be defined by a person’s subjective perception of uncertain outcomes but also by objective probabilities. For example, a risky prospect like a coin flip has unknown outcomes with known probabilities (50% heads, 50% tails.) In general, people interpret information about risky situations in ways that reflect risk aversion when there are possible gains but reflect risk seeking when the alternative is a certain loss. Although uncertainty sometimes refers to risk, it encompasses a broader realm of situations, including ambiguity, which refers to situations with unknown outcomes or with unknown (or imprecisely known) probabilities. These situations are common in everyday life, arising when people evaluate some chance of rain or whether a particular seat might be available on a flight. Generally, people find ambiguity aversive in ways that have meaningful behavioral consequences. However, risk and ambiguity attitudes vary between individuals. Furthermore, a person might be risk averse in a financial situation but risk seeking in a social one, illustrating that such attitudes and perceptions can also vary within a single individual.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf8aaf0f1-a00c-463c-a921-9475a029c4e7/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/OECS_Risk1-vert-61795044014404.png"
   },
   {
     "id": "63b59680-df62-4eb3-9597-a0a902d7bb56",
@@ -2220,6 +2281,18 @@
     "image_url": "https://assets.pubpub.org/jujp52td/Figure1-71753315992178.png"
   },
   {
+    "id": "f1b6c64e-0d80-4337-b55d-8dfc5b9dfaf2",
+    "slug": "2c0dzjpe",
+    "title": "Syntax",
+    "authors": [
+      "Rachel Nordlinger"
+    ],
+    "doi": "10.21428/e2759450.f1b6c64e",
+    "link": "https://doi.org/10.21428/e2759450.f1b6c64e",
+    "abstract": "Syntax is the study of sentence structure—the ways in which words are combined into meaningful phrases and sentences. Syntax is what allows language users to describe and understand the details of complex events and attribute states and actions to entities in the world. It therefore provides a window into how the human mind represents and processes complex information. Sentences are not just strings of words, as shown by the fact that the English sentence “The dog chased the cat across the road” has the same words as the sentence “The cat across the road chased the dog,” yet they have very different meanings and describe different events. Furthermore, the string “Road the chased dog across the the cat” also has the same words but means nothing at all. The rules of syntax help to account for these facts, by determining which combinations of words are grammatical (or well formed) in a given language and how the arrangement of words in a sentence relates to its meaning. Central components of syntax include the linear ordering of words, the expression of grammatical relations such as subject and object, and the hierarchical grouping of words into phrases and larger constituents. Syntactic research investigates which aspects of syntactic structure are universal to all human languages, the ways in which languages vary, and the interface between syntactic structure and other elements of the linguistic system such as semantics, morphology, and discourse structure.",
+    "image_url": null
+  },
+  {
     "id": "704d8d25-657f-474e-ac0b-55070309fc9e",
     "slug": "fd4gbg5v",
     "title": "Taste",
@@ -2230,6 +2303,91 @@
     "link": "https://doi.org/10.21428/e2759450.704d8d25",
     "abstract": "According to the narrow scientific definition, taste, or gustation, is defined as the act, or faculty, of tasting. However, in everyday language, the term is used in several different ways. For example, when people say that they like the taste of something, what they really mean is that they like its flavor (i.e., the combination of taste, smell, and chemesthesis). Other uses of the term include referring to someone’s aesthetic sensibilities, as when people say that so and so has good taste. Researchers have questioned how many basic taste qualities there are as well as whether it even makes sense to talk of basic tastes in the first place.",
     "image_url": "https://assets.pubpub.org/87p5gqrj/61761061188992.png"
+  },
+  {
+    "id": "f40b8e0e-9624-487c-9e27-e358fe43b2b6",
+    "slug": "mvqjzy1w",
+    "title": "The Drift Diffusion Model",
+    "authors": [
+      "Ian Krajbich"
+    ],
+    "doi": "10.21428/e2759450.f40b8e0e",
+    "link": "https://doi.org/10.21428/e2759450.f40b8e0e",
+    "abstract": "The drift diffusion model (DDM) is an account of how binary decisions are made based on noisy pieces of information. Noisy information is translated into evidence favoring one option or the other and accumulated until there is sufficient net evidence favoring an option, akin to a tug-of-war. The DDM explains both the degree of choice consistency/accuracy and the time that it takes to make decisions. In cases in which one option is clearly favored over the other, evidence consistently points in the same direction, and the resulting choices are quick and consistent. In cases in which the options are similarly supported, choices are slow and inconsistent. The DDM explains the speed–accuracy trade-off because demanding more net evidence leads to more accurate/consistent decisions but also requires more time. The DDM has several important properties. Under reasonable assumptions, it is an optimal decision-making procedure—for a desired accuracy, it minimizes the average reaction time (RT). It provides an accurate account of choice and RT data across a wide variety of domains, including perception, memory, and preference. Finally, it is supported by neuroscience research showing that choice-related neural activity rises noisily until a constant threshold is reached, prompting a choice.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf40b8e0e-9624-487c-9e27-e358fe43b2b6/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/simple_DDM_animate-01781733088200.gif"
+  },
+  {
+    "id": "7f2d7559-7f0d-4dcf-9dee-c472db71f977",
+    "slug": "z7lx4w72",
+    "title": "The Extended Evolutionary Synthesis",
+    "authors": [
+      "Eva Jablonka"
+    ],
+    "doi": "10.21428/e2759450.7f2d7559",
+    "link": "https://doi.org/10.21428/e2759450.7f2d7559",
+    "abstract": "The extended evolutionary synthesis (EES) is a 21st century version of evolutionary theory according to which developmental processes, including memory and learning, play a crucial role in heredity and evolution alongside processes of Darwinian selection. The role of the activities of organisms and the development-led evolution of their behaviors and cognition are central to the EES explanatory framework.",
+    "image_url": null
+  },
+  {
+    "id": "e4bf505d-63e2-403d-b492-492533f8981c",
+    "slug": "my8vpqih",
+    "title": "The Free Energy Principle",
+    "authors": [
+      "Maxwell J. D. Ramstead"
+    ],
+    "doi": "10.21428/e2759450.e4bf505d",
+    "link": "https://doi.org/10.21428/e2759450.e4bf505d",
+    "abstract": "The free energy principle is a mathematical principle that describes how interacting objects or “things” (defined in a specific way) change or evolve over time. In this context, a thing is a set of states that can be meaningfully distinguished from other such things (e.g., particle, person, or population), both in the sense that there exists a boundary that separates that thing from other things, and also, through which it is able to interact with other such things. The free energy principle states that things, so defined (as sets of states that are separable from—but coupled to—other things) will look as if they track each other, by virtue of being separable but coupled. That things “track” each other means that they look to an external observer as if they carry information (or encode probabilistic beliefs) about each other. Mathematically, the free energy principle allows researchers to write down equations that describe the change of systems over time. This leads to a new family of mechanics, akin to classical and quantum mechanics, called Bayesian mechanics. In Bayesian mechanics, the time evolution of things minimizes a quantity called variational free energy, which is a function of probabilistic beliefs about the world that can be read in terms of self-information, surprisal, in information theory or Bayesian model evidence, marginal likelihood, in statistics. In summary, the free energy principle says that if something exists, then its dynamics must minimize variational free energy.",
+    "image_url": null
+  },
+  {
+    "id": "e3df24b2-6b7f-4236-b2d8-820c0f680d40",
+    "slug": "h07kwvxo",
+    "title": "The Interaction Engine",
+    "authors": [
+      "Stephen C. Levinson"
+    ],
+    "doi": "10.21428/e2759450.e3df24b2",
+    "link": "https://doi.org/10.21428/e2759450.e3df24b2",
+    "abstract": "The interaction engine is a label for the specialized capacities involved in human social interaction. The interaction engine comprises a suite of specific abilities that enable communication, for example, the capacity for rapid conversational turn-taking using multimodal signals, with systematic contingency between initiating signal and response—in which that contingency is often inference based rather than conventional in character. The properties of informal interaction subsumed within the broader “interaction engine” label appear to be largely universal, in contrast to the diversity of languages and many other aspects of social behavior. They seem to provide a platform that makes it possible for children to acquire their particular language and culture.",
+    "image_url": null
+  },
+  {
+    "id": "79b53c0b-fc8d-4246-b4f5-0063518042a4",
+    "slug": "64sucmct",
+    "title": "The Language of Thought Hypothesis",
+    "authors": [
+      "Nicolas Porot",
+      "Eric Mandelbaum"
+    ],
+    "doi": "10.21428/e2759450.79b53c0b",
+    "link": "https://doi.org/10.21428/e2759450.79b53c0b",
+    "abstract": "The language of thought hypothesis is a thesis about the structure of mental representations. It is an example of the computational–representational theory of mind, according to which much of cognition consists in formal computations over mental representations. What distinguishes the language of thought hypothesis from other such theories is the idea that mental representations share core features with formal languages. The language of thought hypothesis states that thinking is the transformation of mental representations in a language of thought, in which most of what we call “thinking” is in fact inferences performed over sentences in the language. The language of thought is not a natural language, such as Spanish or Haitian Creole. It is a formal language, comparable to the machine language of a computer or formal languages of logic. The language of thought is often claimed to be innate, universal, and pivotal in learning, and it is implicated in processes such as natural language acquisition. However, it is also compatible with learning and reasoning in nonlinguistic creatures as well as in mental processes seemingly unconnected to language such as perception and motor control.",
+    "image_url": "https://assets.pubpub.org/0nuhctcu/Fig 1 HR-71751488927711.png"
+  },
+  {
+    "id": "3614036a-c8f1-4c04-a987-18e5bb1f7d04",
+    "slug": "7fjwb5k3",
+    "title": "The Mind-Body Problem",
+    "authors": [
+      "Tim Crane"
+    ],
+    "doi": "10.21428/e2759450.3614036a",
+    "link": "https://doi.org/10.21428/e2759450.3614036a",
+    "abstract": "The mind–body problem is the problem of explaining how our minds are related to our bodies and to the rest of the material world. It is obvious that our experiences and thoughts, feelings, and emotions are closely connected to our bodies and brains. But what exactly is the nature of this connection? Is your mind simply identical with your brain and central nervous system? Physicalism or materialism says yes. Dualism and idealism say no; dualism says that mind and matter are two fundamentally different kinds of thing, whereas idealism says that reality is ultimately mental in nature. The mind–body problem really consists of two subproblems. The first is the problem of causal interaction, primarily a problem for dualism: If mind and matter are such different things, then how can minds have effects in the material world? The second is the problem of consciousness, primarily a problem for physicalism: How can consciousness simply be something material, since it seems so unlike everything else in the physical world? Taken together, these two subproblems in effect form a dilemma: If the mind is not physical, then how is mental causation possible? But if the mind is physical, then how should consciousness be explained?",
+    "image_url": null
+  },
+  {
+    "id": "7678921b-8c08-417a-8dc7-19c3dcccf046",
+    "slug": "uli3iiu9",
+    "title": "The Turing Test",
+    "authors": [
+      "Diane Proudfoot"
+    ],
+    "doi": "10.21428/e2759450.7678921b",
+    "link": "https://doi.org/10.21428/e2759450.7678921b",
+    "abstract": "“The Turing test” is the name given to a test of human-level intelligence in machines, invented by Alan Turing, the renowned mathematician, codebreaker, and computer pioneer. In Turing’s imitation game, a human interrogator has text conversations with both a human being and a computer that is pretending to be human; the interrogator’s goal is to identify the computer. Computers that mislead interrogators often enough, Turing proposes, can think. Numerous researchers—most recently, the designers of large language models (LLMs)—have claimed that their models pass Turing’s test. These claims reflect the importance of testing to computer science and cognitive science: Without a test, we cannot assess progress toward building human-level AI. As to whether Turing’s imitation game is in fact the test that we need, the jury is still out.",
+    "image_url": null
   },
   {
     "id": "4c3b0935-29d1-4d17-9602-e33ef33a2494",
@@ -2292,18 +2450,6 @@
     "image_url": null
   },
   {
-    "id": "7678921b-8c08-417a-8dc7-19c3dcccf046",
-    "slug": "uli3iiu9",
-    "title": "The Turing Test",
-    "authors": [
-      "Diane Proudfoot"
-    ],
-    "doi": "10.21428/e2759450.7678921b",
-    "link": "https://doi.org/10.21428/e2759450.7678921b",
-    "abstract": "“The Turing test” is the name given to a test of human-level intelligence in machines, invented by Alan Turing, the renowned mathematician, codebreaker, and computer pioneer. In Turing’s imitation game, a human interrogator has text conversations with both a human being and a computer that is pretending to be human; the interrogator’s goal is to identify the computer. Computers that mislead interrogators often enough, Turing proposes, can think. Numerous researchers—most recently, the designers of large language models (LLMs)—have claimed that their models pass Turing’s test. These claims reflect the importance of testing to computer science and cognitive science: Without a test, we cannot assess progress toward building human-level AI. As to whether Turing’s imitation game is in fact the test that we need, the jury is still out.",
-    "image_url": null
-  },
-  {
     "id": "3bef4aa1-d28b-43f4-8a1e-1e4567399130",
     "slug": "1s77iad9",
     "title": "Unconscious Inference",
@@ -2313,7 +2459,7 @@
     "doi": "10.21428/e2759450.3bef4aa1",
     "link": "https://doi.org/10.21428/e2759450.3bef4aa1",
     "abstract": "Unconscious inference refers to the rapid and unconscious, high-level choices made by the visual system to quickly organize input from the eyes into a coherent scene comprising objects, depth, light, and action. The core challenge for vision is that each pattern in an image may have many interpretations. Dark areas may be shadows, holes, dark hair, or clothes. Making sense of the visual input requires inferences—good guesses based on regularities in visual scenes and knowledge about objects and scene properties. Critically, for the visual world to make sense fast enough, these inferences need to operate within about one-tenth to one-third of a second, prior to any conscious awareness of what will be seen. Vision is able to accomplish this remarkable feat because it occupies an enormous chunk of the brain, as much as 30% of the human cortex.",
-    "image_url": null
+    "image_url": "https://assets.pubpub.org/ubyk5n15/Cavanagh Fig 1-01757345841377.png"
   },
   {
     "id": "2760bd31-093d-407a-9b2d-80c8cfb6f478",
@@ -2397,7 +2543,7 @@
     "doi": "10.21428/e2759450.7e642843",
     "link": "https://doi.org/10.21428/e2759450.7e642843",
     "abstract": "Visual search refers to the act of looking for targets in a visual world containing distractors. This could be a search for the cat in the living room, a typo in this paragraph, or a tumor in a chest x-ray. In all these cases and others, fundamental capacity limitations assure that we cannot fully process all visual input at one time. To deal with those limitations, humans (and any animals with a substantial nervous system) have mechanisms of selective attention that allow them to more extensively process some stimuli before moving on to others. Fortunately, attention is not deployed randomly but is under the systematic influence of bottom-up processes (driven by the stimulus) and top-down processes (driven by the conscious or unconscious desires of the searcher). Other factors, like observer experience and scene structure, also influence search. Together, these factors make most routine searches seem effortless, although the world abounds with search tasks that are more difficult, time-consuming, and error prone.",
-    "image_url": "https://assets.pubpub.org/pobjn0v2/71742841238847.png"
+    "image_url": "https://assets.pubpub.org/hl05796i/Fig01 for OECS Search demo-01742841468778.png"
   },
   {
     "id": "8e9a83b0-7fe6-48e9-832b-8747aa245167",
@@ -2458,150 +2604,6 @@
     "doi": "10.21428/e2759450.4f342e36",
     "link": "https://doi.org/10.21428/e2759450.4f342e36",
     "abstract": "Working memory refers to the psychological limit on our capacity to attend to and manipulate stored temporary information in goal-directed thought and behavior. A classic example is mental calculation, where the task involves holding numbers in mind at the same time as shifting attention to operate on component digits and arrive at a result. Temporary storage involves maintaining novel information over time intervals of seconds or at most a few minutes and can be usefully contrasted with our capacity to store vast amounts of previously acquired information in long-term memory over intervals up to a lifetime. Attention is the process we use to focus on a selection of information in working memory, the external environment, or long-term memory. Manipulation covers a wide range of information processing operations linked with conscious awareness, and the term goal refers to the desired outcome of the operations in working memory. Most discussions view working memory as a multimodal system and emphasize the way it uses auditory-verbal and visuospatial information to support cognition. However, it is important to acknowledge the involvement of other, less-studied modalities such touch, smell, and proprioception and the broader role of working memory in the control of action.",
-    "image_url": null
-  },
-  {
-    "id": "b685c075-5479-47ce-9f8a-56016dc6356e",
-    "slug": "ob3n405x",
-    "title": "Depiction",
-    "authors": [
-      "Robert Briscoe"
-    ],
-    "doi": "10.21428/e2759450.b685c075",
-    "link": "https://doi.org/10.21428/e2759450.b685c075",
-    "abstract": "Pictures are puzzling. On the one hand, there is the fact of pictorial diversity: pictures are artifacts produced for a diverse range of purposes, using a variety of methods and materials, and exemplifying many different styles. On the other hand, there is general agreement, at least among philosophers, that depiction is a functional kind. Whether an artifact is a picture depends, broadly speaking, on the way it is used, on how intended viewers are supposed to interpret or respond to it. This suggests that there may be theoretically interesting unity beneath the apparent diversity. But what function do different types of pictures characteristically perform? What is essential to picturing? One starting point is the idea that depiction, unlike language, is a distinctively visual form of representation. To interpret a photograph of an object, for example, you need to see it, and what you understand, when you look at the photograph, concerns the way the depicted object visually appears (or appeared) relative to a certain spatial point of view. Neither of these things need be true of a description of an object. The idea that pictures are distinctively visual representations, although intuitive, has been developed in a variety of competing ways. In particular, there is room for debate concerning both the respects in which depiction is distinctively visual as well as the relevant notion of representation.",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pb685c075-5479-47ce-9f8a-56016dc6356e/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/panel-of-the-horses-chauvet-cave-replica-6349-01783546324970.jpg"
-  },
-  {
-    "id": "fe9529e4-41de-4ad7-be0b-197b99947058",
-    "slug": "xyhzydtg",
-    "title": "Associationism",
-    "authors": [
-      "Robin A. Murphy"
-    ],
-    "doi": "10.21428/e2759450.fe9529e4",
-    "link": "https://doi.org/10.21428/e2759450.fe9529e4",
-    "abstract": "Associationism proposes that most (if not all) animal—including human—understanding, and the ability to act upon that understanding, is the result of learned mental associations. Associations can be thought of as theoretical connections between remembered or imagined experiences. Although associationism may seem a limited psychological perspective on the contents and mechanisms of thought, research suggests it is richer than might be expected. Associations may reflect everything we know: the strength of the learning of an experience, the physical intensity of experience, the summation of similar previous experiences, and the attention devoted to those experiences as well as their perceived value. From these connections, individuals construct an understanding of their environment, helping them understand how things relate to one another, and this provides the data employed to interact, explore, decide, and achieve goals. Associationism explains how a dog acts and learns regarding the sights, smells, and sounds relevant for dinner, just as it does for a person. The goals for a psychological theory of association are threefold. First, they aim to describe the conditions that encourage association formation. Second, they aim to describe the content of those associations, what is remembered and linked in the mind. Third, theories of association aim to explain how associations translate into action. Finally, moving beyond theory to describe the workings of the brain, some associationists attempt to relate the dynamics and content of associations to brain cells (i.e., neurons) and their connections.",
-    "image_url": null
-  },
-  {
-    "id": "f1b6c64e-0d80-4337-b55d-8dfc5b9dfaf2",
-    "slug": "2c0dzjpe",
-    "title": "Syntax",
-    "authors": [
-      "Rachel Nordlinger"
-    ],
-    "doi": "10.21428/e2759450.f1b6c64e",
-    "link": "https://doi.org/10.21428/e2759450.f1b6c64e",
-    "abstract": "Syntax is the study of sentence structure—the ways in which words are combined into meaningful phrases and sentences. Syntax is what allows language users to describe and understand the details of complex events and attribute states and actions to entities in the world. It therefore provides a window into how the human mind represents and processes complex information. Sentences are not just strings of words, as shown by the fact that the English sentence “The dog chased the cat across the road” has the same words as the sentence “The cat across the road chased the dog,” yet they have very different meanings and describe different events. Furthermore, the string “Road the chased dog across the the cat” also has the same words but means nothing at all. The rules of syntax help to account for these facts, by determining which combinations of words are grammatical (or well formed) in a given language and how the arrangement of words in a sentence relates to its meaning. Central components of syntax include the linear ordering of words, the expression of grammatical relations such as subject and object, and the hierarchical grouping of words into phrases and larger constituents. Syntactic research investigates which aspects of syntactic structure are universal to all human languages, the ways in which languages vary, and the interface between syntactic structure and other elements of the linguistic system such as semantics, morphology, and discourse structure.",
-    "image_url": null
-  },
-  {
-    "id": "20e2f409-d06f-427d-814b-1d8d30691bd9",
-    "slug": "8tkz4eis",
-    "title": "Deductive Reasoning",
-    "authors": [
-      "Ruth M.J. Byrne"
-    ],
-    "doi": "10.21428/e2759450.20e2f409",
-    "link": "https://doi.org/10.21428/e2759450.20e2f409",
-    "abstract": "An enduring question that has preoccupied humankind for centuries is whether humans are rational beings. Are people capable of abstract hypothetical thought, and can they reason well from the information available to them to infer a good conclusion? When people reason deductively, they try to reach a conclusion that must be true provided the information on which it is based is true. Experiments have been carried out on a wide variety of deductive inferences, and conditional inferences are one of the most commonly studied. People find some conditional inferences easy to make and others very difficult. Their mistakes are informative about the sorts of mental representations and cognitive processes that they rely on to make inferences.",
-    "image_url": null
-  },
-  {
-    "id": "ac0b2c11-5b12-4675-b1a6-2a512e7b5d74",
-    "slug": "qf5f7ox3",
-    "title": "Perceptual Constancy",
-    "authors": [
-      "E. J. Green"
-    ],
-    "doi": "10.21428/e2759450.ac0b2c11",
-    "link": "https://doi.org/10.21428/e2759450.ac0b2c11",
-    "abstract": "Perceptual constancy refers to the ability to perceive the same worldly property despite variation in patterns of stimulation received at the sense organs. For example, as you view a penny at various slants, it continues to appear circular despite changes in the shape of the image it projects onto the retina. Likewise, when you perceive a white wall under uneven illumination, you perceive the wall as uniformly white despite variation in the intensity of the light that different parts of the wall supply to the eyes. Perceptual constancy thus involves a type of stability in the outputs of perceptual systems (perceptual representations of objects or properties in the environment) despite variation in their inputs (patterns of proximal stimulation).",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pac0b2c11-5b12-4675-b1a6-2a512e7b5d74/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Perceptual_Constancy_fig_1-01789072369833.png"
-  },
-  {
-    "id": "a8d2f786-4b98-49fd-b2f5-b8c8c592fa5c",
-    "slug": "rkp74t0d",
-    "title": "AI and Education",
-    "authors": [
-      "Shayan Doroudi"
-    ],
-    "doi": "10.7551/e2759450.a8d2f786",
-    "link": "https://doi.org/10.7551/e2759450.a8d2f786",
-    "abstract": "Among both the general public and researchers today, the intersection of artificial intelligence (AI) and education typically brings to mind the various ways in which AI can be used in educational settings. This topic is a focus of intense interest today, as large language models (LLMs) are seen by some as enabling new opportunities in education and by others as introducing new threats to education (e.g., using LLMs for cognitive offloading or cheating). However, AI and education are two fields that have been historically connected in a much deeper way, going back to the early days of AI and cognitive science. AI research can help to understand how people learn and how to thereby improve educational practice; similarly, education may offer insights for how to best study learning in humans and machines, thereby advancing AI.",
-    "image_url": null
-  },
-  {
-    "id": "f8aaf0f1-a00c-463c-a921-9475a029c4e7",
-    "slug": "939qdsx6",
-    "title": "Risk and Uncertainty",
-    "authors": [
-      "Uma R. Karmarkar"
-    ],
-    "doi": "10.7551/e2759450.f8aaf0f1",
-    "link": "https://doi.org/10.7551/e2759450.f8aaf0f1",
-    "abstract": "Risk can be defined by a person’s subjective perception of uncertain outcomes but also by objective probabilities. For example, a risky prospect like a coin flip has unknown outcomes with known probabilities (50% heads, 50% tails.) In general, people interpret information about risky situations in ways that reflect risk aversion when there are possible gains but reflect risk seeking when the alternative is a certain loss. Although uncertainty sometimes refers to risk, it encompasses a broader realm of situations, including ambiguity, which refers to situations with unknown outcomes or with unknown (or imprecisely known) probabilities. These situations are common in everyday life, arising when people evaluate some chance of rain or whether a particular seat might be available on a flight. Generally, people find ambiguity aversive in ways that have meaningful behavioral consequences. However, risk and ambiguity attitudes vary between individuals. Furthermore, a person might be risk averse in a financial situation but risk seeking in a social one, illustrating that such attitudes and perceptions can also vary within a single individual.",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf8aaf0f1-a00c-463c-a921-9475a029c4e7/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/OECS_Risk1-vert-61795044014404.png"
-  },
-  {
-    "id": "42e071e9-e62e-42c7-b160-ae4674e53f59",
-    "slug": "hiaxe7jh",
-    "title": "Joint Action",
-    "authors": [
-      "Natalie Sebanz"
-    ],
-    "doi": "10.7551/e2759450.42e071e9",
-    "link": "https://doi.org/10.7551/e2759450.42e071e9",
-    "abstract": "When two or more agents coordinate their actions to bring about a change in the environment, they perform a joint action. Prominent examples include taking a walk together, painting a house, moving furniture, or cooking together. The ability to engage in joint action is also crucial for many social interactions involving a high level of skills, be it making music together, performing joint surgery, dancing, or playing team sports. Cognitive science research on joint action has focused on the behavioral, cognitive, and neural mechanisms that enable individuals to form mental representations of each other’s contributions, to predict each other’s actions, and to coordinate their actions in time. This work has contributed to our understanding of how individual perception, action, and cognition are modulated in the service of joint action as well as revealing how processes underlying joint action interact with other social cognitive abilities. Current research aims to expand our understanding of joint action by studying real-world interactions, the role of interbrain synchronization, and interactions within larger groups. Joint action research is important for cognitive science because it contributes to our understanding of the social mind as well as advancing the development of human–robot interaction.",
-    "image_url": null
-  },
-  {
-    "id": "944f88c7-7b5e-4fb8-b05b-8a6641b6943f",
-    "slug": "hmzfuqou",
-    "title": "Predictive Processing",
-    "authors": [
-      "Jakob Hohwy"
-    ],
-    "doi": "10.7551/e2759450.944f88c7",
-    "link": "https://doi.org/10.7551/e2759450.944f88c7",
-    "abstract": "Predictive processing is a broad theoretical framework for explaining mind and cognition. According to this framework, agents have internal models of their likely environment and bodily states; they use this model to generate expectations for what their sensory observations should be, which they can compare to their actual observations, using the mismatch to update their perceptual beliefs about the state of the world. Agents can also use their model to guide action by using the model to generate observations they prefer to receive and selectively sampling the world until they do receive them. For example, an agent prefers to be on the other side of the road and uses their internal model of roads and cars to generate the proprioceptive and visual observations they would expect to receive if they were to walk to the other side; they start walking so those expected observations can occur, and they begin to receive their expected proprioceptive observations. However, looking to the side, they receive unexpected visual observations from a speeding car that cause them to update their perceptual beliefs and generate new expected observations; they turn back and plan a new course of action. In this predictive process, the main burden for the agent is on how they structure, update, and simplify their internal model over time. Predictive processing is an influential paradigm in cognitive science and many other academic disciplines which is used to explain and unify perception, attention, and decision-making. Predictive processing is employed as an interpretative lens on an extraordinarily wide range of perceptual and cognitive phenomena.",
-    "image_url": null
-  },
-  {
-    "id": "5ce039d8-534b-4c32-9d92-72af039e38e5",
-    "slug": "2u16ljco",
-    "title": "Degrees of Consciousness",
-    "authors": [
-      "Andrew Y. Lee"
-    ],
-    "doi": "10.7551/e2759450.5ce039d8",
-    "link": "https://doi.org/10.7551/e2759450.5ce039d8",
-    "abstract": "An entity is conscious, in the phenomenal sense, just in case there is something it is like to be that entity, meaning it has first-person experiences. Whether consciousness comes in degrees is a matter of whether some creatures (or mental states) are more or less conscious than others. For example, if humans are more conscious than fish, or if high-arousal states are more conscious than drowsy states, then consciousness comes in degrees. The question of whether consciousness comes in degrees arises across cognitive science—in the clinical assessment of disorders of consciousness, in research on animal and infant minds, and in debates about artificial consciousness. Yet there is no consensus on whether consciousness does in fact come in degrees. There is even controversy over whether the very idea of degrees of consciousness is coherent. Making progress requires disentangling degrees of consciousness from several nearby ideas, including vagueness, continuity, and multidimensionality.",
-    "image_url": null
-  },
-  {
-    "id": "fcf12eb2-f391-4b52-8c6f-cc0b9518b56e",
-    "slug": "71shv0bk",
-    "title": "Model Fitting",
-    "authors": [
-      "Julia M. Haaf"
-    ],
-    "doi": "10.7551/e2759450.fcf12eb2",
-    "link": "https://doi.org/10.7551/e2759450.fcf12eb2",
-    "abstract": "Model fitting is the process of determining the values of parameters of a statistical model that are optimal for capturing patterns of a given dataset. In cognitive science, statistical models are used to describe and explain human behavior, such as choices or response times, using unknown parameters. These parameters are mathematical variables that describe certain characteristics of the model such as the mean and variability of response times. Models are fit to behavioral data by estimating the values of these unknown parameters such that the data are described as accurately as possible. The criterion used to assess what “accurate fit” means depends on the estimation algorithm. The goal of model fitting is to better understand the nature of cognitive processes and, in many cases, to compare different models that relate to competing theoretical accounts.",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pfcf12eb2-f391-4b52-8c6f-cc0b9518b56e/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/hist_dat-01793143108300.png"
-  },
-  {
-    "id": "015cbdf0-f553-4213-9960-d6dab42ca383",
-    "slug": "nl5qjii1",
-    "title": "Abduction",
-    "authors": [
-      "Igor Douven"
-    ],
-    "doi": "10.7551/e2759450.015cbdf0",
-    "link": "https://doi.org/10.7551/e2759450.015cbdf0",
-    "abstract": "Abduction is a mode of reasoning in which reasoners are guided by explanatory considerations. For instance, someone may infer that Jim, a not too bright student, cheated on the exam for which he is known to have been unprepared because cheating best explains why he passed. Experimental evidence shows that people frequently use this type of inference in daily reasoning. Abduction has also been said to occupy a central place in scientific methodology, warranting the acceptance of the best explanation of the available data. At the same time, abduction has been criticized for being either redundant or giving rise to irrational reasoning, the latter critique mostly coming from Bayesian researchers. Much recent work on abduction has gone into clarifying what it actually is, into challenging the Bayesian criticisms directed against abduction, and into defending abduction as an ecologically, rather than universally, rational mode of reasoning.",
     "image_url": null
   }
 ]

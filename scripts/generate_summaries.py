@@ -68,6 +68,10 @@ def main():
     summaries = json.loads(summaries_path.read_text()) if summaries_path.exists() else {}
 
     generated = 0
+
+    def save():
+        summaries_path.write_text(json.dumps(summaries, indent=2, ensure_ascii=False))
+
     for f in files:
         art = json.loads(f.read_text())
         aid, title, text = art["id"], art.get("title") or "", art.get("plain_text") or ""
@@ -76,12 +80,11 @@ def main():
         if not text:
             print(f"  skip (no text): {title}")
             continue
-        hook = make_hook(client, model, prompt, title, text)
-        summaries[aid] = hook
+        summaries[aid] = hook = make_hook(client, model, prompt, title, text)
+        save()  # keep what we have if a later call fails
         generated += 1
         print(f"  {title}: {hook}")
 
-    summaries_path.write_text(json.dumps(summaries, indent=2, ensure_ascii=False))
     print(f"\nGenerated {generated} new summaries; {len(summaries)} total in data/summaries.json")
 
 

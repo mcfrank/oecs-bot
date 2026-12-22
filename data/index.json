@@ -1,5 +1,30 @@
 [
   {
+    "id": "1529c798-75f7-48ce-8a1a-6d4dab0e01b0",
+    "slug": "c7fncv7f",
+    "title": "4E Cognition",
+    "authors": [
+      "Albert Newen",
+      "Shaun Gallagher"
+    ],
+    "doi": "10.21428/e2759450.1529c798",
+    "link": "https://doi.org/10.21428/e2759450.1529c798",
+    "abstract": "4E cognition refers to the idea that cognition is embodied, embedded, enacted, and extended. Each of these four theses has been advanced in opposition to the idea that cognition is primarily a matter of what goes on in the head, and each draws attention to the fact that the body and the world play a crucial role in many forms of cognition. Although there are significant differences among these approaches and each of these theses has been defended individually, many theorists view them as a relatively coherent package best held together. In addition to advancing new psychological hypotheses, 4E theorists have played an important role in philosophical theorizing; the focus on the active body in the world has numerous consequences for theories of representation, language, and cognition in general.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p1529c798-75f7-48ce-8a1a-6d4dab0e01b0/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Figure_1_4ECognition-61784664453939.png"
+  },
+  {
+    "id": "32a49570-936f-4fa0-b170-5b2a7dc3fbcf",
+    "slug": "gasxfap5",
+    "title": "Acquired Language Disorders",
+    "authors": [
+      "Stephen M. Wilson"
+    ],
+    "doi": "10.21428/e2759450.32a49570",
+    "link": "https://doi.org/10.21428/e2759450.32a49570",
+    "abstract": "Acquired language disorders are communication impairments that develop after language has been normally established, resulting from neurological damage rather than developmental issues. The term aphasia is used to refer to acquired language disorders. Aphasia may impact any combination of spoken language comprehension or production, reading, or writing, depending on the location and severity of the neurological damage. In most individuals, the brain regions that are most essential for language are localized to the left hemisphere of the brain, so acquired language disorders are usually caused by damage to the left hemisphere, with the most common cause being stroke. Understanding acquired language disorders provides crucial insights into the neural organization of language, while these disorders also serve as a model system for investigating fundamental principles of brain organization, neuroplasticity, and recovery that apply broadly across cognitive neuroscience.",
+    "image_url": null
+  },
+  {
     "id": "3036d218-80d9-425a-9367-9d3b0c4b9793",
     "slug": "imt0sy0t",
     "title": "Action",
@@ -18,21 +43,9 @@
     "authors": [
       "Azzurra Ruggeri"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/go1i5g7i",
+    "doi": "10.21428/e2759450.703d687c",
+    "link": "https://doi.org/10.21428/e2759450.703d687c",
     "abstract": "Active learning is the process by which learners actively seek, select, and organize information, shaping their own learning experiences rather than passively receiving information. It encompasses a wide range of behaviors, from making choices about what and how to learn to deciding which sources to consult, what questions to ask, and how to explore new environments, online or offline. Although it often involves information search, the defining feature is the learner’s agency in making choices aimed at improving learning in terms of performance, competence, and understanding rather than merely making decisions. Using formal measures from information theory and computational psychology, contemporary research applies computational models like Bayesian frameworks to quantify the efficiency (informativeness of choices) and effectiveness (accuracy of outcomes) of active learning behaviors. These approaches make it possible to trace their development, capture individual differences and map them onto other cognitive or motivational factors, explore cross-cultural patterns, and measure gains from interventions.",
-    "image_url": null
-  },
-  {
-    "id": "32a49570-936f-4fa0-b170-5b2a7dc3fbcf",
-    "slug": "gasxfap5",
-    "title": "Acquired Language Disorders",
-    "authors": [
-      "Stephen M. Wilson"
-    ],
-    "doi": "10.21428/e2759450.32a49570",
-    "link": "https://doi.org/10.21428/e2759450.32a49570",
-    "abstract": "Acquired language disorders are communication impairments that develop after language has been normally established, resulting from neurological damage rather than developmental issues. The term aphasia is used to refer to acquired language disorders. Aphasia may impact any combination of spoken language comprehension or production, reading, or writing, depending on the location and severity of the neurological damage. In most individuals, the brain regions that are most essential for language are localized to the left hemisphere of the brain, so acquired language disorders are usually caused by damage to the left hemisphere, with the most common cause being stroke. Understanding acquired language disorders provides crucial insights into the neural organization of language, while these disorders also serve as a model system for investigating fundamental principles of brain organization, neuroplasticity, and recovery that apply broadly across cognitive neuroscience.",
     "image_url": null
   },
   {
@@ -228,6 +241,30 @@
     "image_url": null
   },
   {
+    "id": "a05be144-73bd-40e5-8d75-9857249c50db",
+    "slug": "2rs0uioi",
+    "title": "Braille",
+    "authors": [
+      "Robert Englebretson"
+    ],
+    "doi": "10.21428/e2759450.a05be144",
+    "link": "https://doi.org/10.21428/e2759450.a05be144",
+    "abstract": "Braille is a tactile writing system that serves as the primary means of literacy for many individuals who are blind or visually impaired. It enables active engagement with written language and is used for all of the same purposes for which sighted readers use print. Braille systems exist for over 130 languages, for mathematics and science, for music, and even for the notation of hobbies such as chess and knitting. The basic unit of the script is a six-dot unit ⠿ called a braille cell, in which each dot is either raised or not, giving a total of 26 combinations—63 characters plus the space. Braille cells have a standard size, with prescribed dimensions for dot height, dot spacing, and the distance between characters. Braille is relevant to several areas within the cognitive sciences, including the relationship between orthography and sublexical structure, tactile perception, and neuroplasticity.",
+    "image_url": null
+  },
+  {
+    "id": "1746d1ef-42bc-4bd0-be10-536c724e1add",
+    "slug": "mrj0pnj5",
+    "title": "Categorization",
+    "authors": [
+      "Gary Lupyan"
+    ],
+    "doi": "10.21428/e2759450.1746d1ef",
+    "link": "https://doi.org/10.21428/e2759450.1746d1ef",
+    "abstract": "Categorization involves treating different things as the same. One common function of categorization is recognition. When an animal recognizes a new substance as being edible, it is categorizing it as a member of the category of edible things. Another function is inference. Categorizing an object as an apple licenses inferences about its likely taste and that it will bruise if dropped. For people, a common use of categorization is naming. Although the differences between a kitchen chair and an office chair are readily apparent, in referring to them both as “chairs,” we are explicitly categorizing them as members of the category of chairs. Because categorization is entangled with perception, memory, language, inference, and decision-making, understanding any of these processes requires grappling with how categorization works, making it a foundational topic in the cognitive sciences. The study of categorization includes the computational processes that enable it, the study of factors that influence the ease of categorization, and the relationship between our concepts (the products of categorization) and the structure of the world—whether concepts reflect a pre-existing structure or help impose one, rendering the world comprehensible in the first place.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p1746d1ef-42bc-4bd0-be10-536c724e1add/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/categorization_OECS_figure_1-01782495538353.png"
+  },
+  {
     "id": "02bf2682-aca1-4234-9b7a-2f2a7a322dd3",
     "slug": "i1om74mo",
     "title": "Causal Learning",
@@ -331,10 +368,10 @@
     "authors": [
       "Jens Krause"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/fnnslclq",
+    "doi": "10.21428/e2759450.e19abb46",
+    "link": "https://doi.org/10.21428/e2759450.e19abb46",
     "abstract": "Collective intelligence is characterized by a number of factors; individuals need to independently (or at least partially independently) collect information in their environment. This information must be processed through social interaction and result in a solution to a cognitive problem in a way that could not have been implemented by an isolated individual. Examples of collective intelligence can be found across the animal kingdom, ranging from slime molds to insects, fish, birds, and humans. In nonhuman animals, decisions that are based on collective intelligence usually outperform those of individuals. In humans, this is not necessarily always the case, but the process by which collective decisions come about is different from that of individual decisions. The concept of collective intelligence is increasingly influential in the cognitive sciences because it extends the study of cognition from individuals to groups and puts the emphasis on how different agents solve a problem together.",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pe19abb46-367b-4351-a9a8-69b98acc7404/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/figure_berdahl_pacher-61780511475292.jpg"
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pe19abb46-367b-4351-a9a8-69b98acc7404/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Figure_Berdhal_Pacher_updated-71781732182516.jpg"
   },
   {
     "id": "671362c9-ba86-4a31-8c0c-66a2f7d16240",
@@ -406,8 +443,8 @@
       "Gregory E. Cox",
       "Richard M. Shiffrin"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/8c02n2f1",
+    "doi": "10.21428/e2759450.ae707372",
+    "link": "https://doi.org/10.21428/e2759450.ae707372",
     "abstract": "Our memories make us human, governing everything we are, do, act, decide, plan, and remember. Given the complexity of the mind and brain, simplified models are an essential tool for understanding how memory works. These models help researchers describe how experiences are represented in memory and the processes by which they are stored and retrieved. Although some models can be described using words, models expressed in formal terms, via mathematics or computer simulation, make explicit the basis for their explanations and allow precise predictions to be derived and tested. Computational models of memory are as diverse as the phenomena they address but tend to share a number of essential elements. They distinguish between memory for events with specific personal context (episodic memories) and memory for broadly relevant knowledge and skills (semantic memories); they distinguish between memory representations held in a temporarily active state (short-term memories) and those that are not currently active but could be (long-term memories); and they describe retrieval as a process that involves using a probe of memory, formed using available cues, to activate memory representations based on their degree of similarity to the probe.",
     "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pae707372-ad2c-41f0-83b2-2a3dac73963d/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/fig1-21778005657519.png"
   },
@@ -418,8 +455,8 @@
     "authors": [
       "Matteo Colombo"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/cmg9r89u",
+    "doi": "10.21428/e2759450.2780596f",
+    "link": "https://doi.org/10.21428/e2759450.2780596f",
     "abstract": "The computational theory of mind (CTM) claims that the mind is a computing system. Support for this claim comes from the success of artificial computing systems at performing certain learning, reasoning, and language processing tasks as well as the empirical and explanatory fruitfulness of computational modeling in psychology and neuroscience. The idea that reasoning is a kind of computation predates groundbreaking results in computability theory, the invention of computers, and the emergence of cognitive science in the 20th century. However, these advances played a decisive role in developing that seminal idea into a full-fledged CTM. In fact, there is no single CTM; there is a cluster of positions sharing the insight that the mind is somehow computational but disagreeing on such basic questions such as how computational models of mental capacities relate to physical descriptions of concrete systems or what kinds of computations best explain human mental capacities. Although CTM is currently the main paradigm in cognitive science, objections to CTM include the worry that it is explanatorily empty, the contention that CTM is a fundamentally misguided approach to understanding the mental capacities of organisms, and the alleged impossibility of explaining human common sense, creativity, understanding, and consciousness in computational terms.",
     "image_url": null
   },
@@ -516,8 +553,8 @@
     "authors": [
       "Mathias Benedek"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/wr2z56el",
+    "doi": "10.21428/e2759450.0066e600",
+    "link": "https://doi.org/10.21428/e2759450.0066e600",
     "abstract": "In cognitive science, creativity is usually defined as the production of a solution, behavior, or outcome that is both novel and effective. Novelty refers to how uncommon, different, or surprising a solution is, whereas effectiveness refers to whether it is task-appropriate or valued. Although there is broad consensus on the relevance of both criteria, what is considered novel and effective—and thus creative—still depends on time, culture, and the background of the evaluator. According to the 4P model, creativity can be examined at the levels of the creative process, product, person, and environment (“press”). Studies of the creative process aim to understand the (neuro)cognitive mechanisms in creative thinking as well as the dynamics of cognition and behavior underlying creative accomplishments. Research at the product level explores what constitutes a creative outcome in different domains and at different levels of significance, ranging from personally meaningful to publicly recognized contributions. The person level is concerned with how individual differences in cognitive abilities, personality traits, and domain-specific expertise predict whether and how effectively people engage in creative behaviors. Research at the environment level seeks to understand the contextual factors that support versus undermine creativity. Collectively, advances across these levels of examination have fostered an understanding of creative cognition not as a specialized faculty but as a core component of human cognition.",
     "image_url": null
   },
@@ -589,8 +626,8 @@
     "authors": [
       "Hilary Richardson"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/9ieavrmm",
+    "doi": "10.21428/e2759450.46da0cd7",
+    "link": "https://doi.org/10.21428/e2759450.46da0cd7",
     "abstract": "Developmental cognitive neuroscientists study the baby, child, and adolescent brain to learn when and how cognition develops. Neuroscience techniques—electroencephalography (EEG), functional near-infrared spectroscopy (fNIRS), magnetoencephalography (MEG), and functional magnetic resonance imaging (fMRI), among others—can provide insights into the neural mechanisms that underlie cognition and its development. These tools can also measure cognition in populations whose behavioral repertoire is limited (e.g., babies). Developmental cognitive neuroscientists are often interested in understanding variation in brain and cognitive development, for example, in individuals with neurodevelopmental disorders, in hopes of learning how best to support young people.",
     "image_url": null
   },
@@ -613,9 +650,9 @@
     "authors": [
       "Gemma Boleda"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/gbaucew9",
-    "abstract": "Distributional semantics is an approach to meaning that takes the use of words and other linguistic units as the basis for semantic representation. It is based on the observation that words that are similar or related in meaning (such as “cat” and “dog”) appear in similar linguistic contexts (“I just took my __ to the vet”). This systematic relationship enabled the development of a methodological framework to obtain useful semantic representations at scale thanks to the availability of databases containing large amounts of digitized texts (corpora), computing power, and learning algorithms. These algorithms take a corpus as input and produce a distributional model (also known as semantic spaces or vector spaces) as output. Distributional models treat words as vectors, that is, points in a high-dimensional space. Vector similarity, or closeness in the space, mirrors semantic relatedness because two expressions that appear in similar contexts in the corpus are assigned similar vectors in the model. Distributional semantics is influential in cognitive science and artificial intelligence and is one of the foundations of modern deep learning approaches to language.",
+    "doi": "10.21428/e2759450.50749b98",
+    "link": "https://doi.org/10.21428/e2759450.50749b98",
+    "abstract": "Distributional semantics is an approach to meaning that takes the use of words and other linguistic units as the basis for semantic representation. It is based on the observation that words that are similar or related in meaning (such as “cat” and “dog”) appear in similar linguistic contexts (“I just took my __ to the vet”). This systematic relationship enabled the development of a methodological framework to obtain useful semantic representations at scale thanks to the availability of large amounts of digitized texts (corpora), computing power, and learning algorithms. These algorithms take a corpus as input and produce a distributional model (also known as semantic space or vector space) as output. Distributional models treat words as vectors, that is, points in a high-dimensional space. Vector similarity, or closeness in the space, mirrors semantic relatedness because two expressions that appear in similar textual contexts in the corpus are assigned similar vectors in the model. Distributional semantics is influential in cognitive science and artificial intelligence and is one of the foundations of modern deep learning approaches to language.",
     "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p50749b98-0c3c-4081-bd37-18a4ee06296f/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Figure1-distributional_semantics_oecs_R1-31780512489793.png"
   },
   {
@@ -625,10 +662,10 @@
     "authors": [
       "Ian Krajbich"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/mvqjzy1w",
+    "doi": "10.21428/e2759450.f40b8e0e",
+    "link": "https://doi.org/10.21428/e2759450.f40b8e0e",
     "abstract": "The drift diffusion model (DDM) is an account of how binary decisions are made based on noisy pieces of information. Noisy information is translated into evidence favoring one option or the other and accumulated until there is sufficient net evidence favoring an option, akin to a tug-of-war. The DDM explains both the degree of choice consistency/accuracy and the time that it takes to make decisions. In cases in which one option is clearly favored over the other, evidence consistently points in the same direction, and the resulting choices are quick and consistent. In cases in which the options are similarly supported, choices are slow and inconsistent. The DDM explains the speed–accuracy trade-off because demanding more net evidence leads to more accurate/consistent decisions but also requires more time. The DDM has several important properties. Under reasonable assumptions, it is an optimal decision-making procedure—for a desired accuracy, it minimizes the average reaction time (RT). It provides an accurate account of choice and RT data across a wide variety of domains, including perception, memory, and preference. Finally, it is supported by neuroscience research showing that choice-related neural activity rises noisily until a constant threshold is reached, prompting a choice.",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf40b8e0e-9624-487c-9e27-e358fe43b2b6/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/figure1-21780513051351.png"
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf40b8e0e-9624-487c-9e27-e358fe43b2b6/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/simple_DDM_animate-01781733088200.gif"
   },
   {
     "id": "6ebfd2ab-4897-4c14-9140-d7334ea1f02f",
@@ -666,6 +703,18 @@
     "link": "https://doi.org/10.21428/e2759450.bd18e60f",
     "abstract": "Economic games enable the study of individual decisions in a social dilemma in which the interest of the group and the individual are in conflict. The simplest economic game is the prisoner’s dilemma: Two players each decide simultaneously to cooperate or not with the other player. They achieve the highest joint gain if both cooperate. If one cooperates and the other defects, the defector gains most and the cooperator least. If both defect, they jointly gain less than had they both cooperated—hence the dilemma. The most famous social dilemma is the tragedy of the commons. It states that a public resource will be overused whenever people have free access. Eventually, the resource will collapse, causing a tragedy for all. The economic game mimicking this social dilemma is the public goods game, in which each member of a group contributes anonymously to a fund that will be doubled and redistributed among all group members irrespective of their contribution. Not contributing gains the individual the most but induces others to join free-riding until nobody contributes. Some examples are cattle overgrazing common pastures and the global carbon dioxide output that causes climate change. There are economic games mimicking other social dilemmas.",
     "image_url": null
+  },
+  {
+    "id": "f01fd0e5-6511-46f0-bda7-eff9e47ed6cd",
+    "slug": "bhn7j5s7",
+    "title": "Emotions, Moods, and Affective States",
+    "authors": [
+      "Nicole C. Rust"
+    ],
+    "doi": "10.21428/e2759450.f01fd0e5",
+    "link": "https://doi.org/10.21428/e2759450.f01fd0e5",
+    "abstract": "The phenomena that comprise emotions, moods, and affective states are united by their valence—their pleasantness or unpleasantness—such as the pleasure of seeing a baby laugh or the aversion to smelling feces. Beyond this broadly accepted defining characteristic, the researchers who study them have a multitude of ideas about how to best define their constructs, what shapes them, and the most promising path toward understanding them scientifically. For instance, many researchers agree that emotions should be distinguished from moods, but not all agree on the criteria that differentiate them. Similarly, some restrict the terms emotion and mood to instances in which subjective experience is evident (and thus to humans capable of subjective report), whereas others apply them more broadly (to nonhuman animals and human infants). Still others propose abandoning categories like emotion, arguing that they are not groups around which theories can be shaped. The rationales behind these conceptual disputes underscore the multifaceted complexity of these important but little-understood phenomena, as does their contrast with functions with more widely settled terminology such as memory. The concepts and terms used to describe affective phenomena carry important legal and ethical implications.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf01fd0e5-6511-46f0-bda7-eff9e47ed6cd/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Circumplex2-21781819063030.png"
   },
   {
     "id": "112fbf72-31c7-4d25-b533-93f796f483e3",
@@ -904,8 +953,8 @@
     "authors": [
       "Ulrike Hahn"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/aj80dki5",
+    "doi": "10.21428/e2759450.84dbfd75",
+    "link": "https://doi.org/10.21428/e2759450.84dbfd75",
     "abstract": "Rationality—that is, reasonable judgment, evaluation of evidence, and decision-making—is a topic that runs through cognitive science both on a methodological level and as a topic of empirical inquiry. Over millennia, research has developed normative standards against which the rationality of human and nonhuman agents is evaluated. Different applications of those normative standards within cognitive science include the method of rational analysis and the use of decision theory as a conceptual framework for cognitive neuroscience that goes beyond mere stimulus–response relationships. At the same time, a wealth of empirical research has sought to determine the extent to which human and nonhuman agents (descriptively) live up to these rational norms.",
     "image_url": null
   },
@@ -1084,8 +1133,8 @@
     "authors": [
       "Tomer Ullman"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/m27ympza",
+    "doi": "10.21428/e2759450.3f7da5ce",
+    "link": "https://doi.org/10.21428/e2759450.3f7da5ce",
     "abstract": "People reasonably predict how things will fall, slide, ooze, drape, and crash, and they do so quickly, easily, and automatically. People do not have to be trained physicists to reason in this way about the everyday dynamics of everyday objects. However, people are also not perfect in their physical reasoning, and they make systematic mistakes and errors. This overall sense of intuitive physics is an important part of commonsense reasoning and a current target for building more human-like artificial intelligence. Several competing frameworks attempt to explain both the successes and failures of human physical reasoning. Although there is no strong consensus yet on which framework is correct, two of the main current approaches to intuitive physics emphasize either mental simulation (a process that updates an internal model of the world) or features and heuristics (which map a given perceptual input to a physical judgment).",
     "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p3f7da5ce-3e10-4f58-83a5-9fa2967e0cd7/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/intuitive_physics_oecs_figure1-21780520869242.png"
   },
@@ -1212,18 +1261,6 @@
     "image_url": null
   },
   {
-    "id": "e223a86b-8d6d-4a35-b69a-dd9b081c31b2",
-    "slug": "5wqto9iq",
-    "title": "Linguistic Variation",
-    "authors": [
-      "Evan Kidd"
-    ],
-    "doi": "10.21428/e2759450.e223a86b",
-    "link": "https://doi.org/10.21428/e2759450.e223a86b",
-    "abstract": "Languages and their users show considerable variability. While crosslinguistic variation amongst the world’s 7,000 or so languages is self-evident, there exists significant variation amongst individuals (i.e., individual differences) and within and across communities of language users (i.e., sociolinguistic and dialectal variation). For instance, at the individual level, there is variability in the rate with which children acquire language and in adults’ ultimate attainment. There is also consistent language-internal variation in the way users produce language. This is evident both in how they say something (e.g., differences in pronunciation of words) and what they say (e.g., differences in the expression of the same or similar ideas). Finally, there is variation across linguistic communities in the form of dialects, which mark language users as part of a sociolinguistic and geographically defined group. Linguistic variation is important because it sheds light on how languages are acquired and represented, how they interface with other cognitive and social variables, and how variation leads to language change across time.",
-    "image_url": null
-  },
-  {
     "id": "9a728587-7b68-4d57-bcc4-f047d8d3e790",
     "slug": "ovf6i08h",
     "title": "Linguistic Universals",
@@ -1233,6 +1270,18 @@
     "doi": "10.21428/e2759450.9a728587",
     "link": "https://doi.org/10.21428/e2759450.9a728587",
     "abstract": "Linguistic universals are generalizations about language structure hypothesized to hold for all human languages. A common view is that linguistic universals are unrestricted, that is, of the form ‘All languages have X’ (e.g., ‘All languages have nouns and verbs’). However, languages are extremely diverse in structure, and unrestricted universals are quite rare. The great majority of known linguistic universals are restricted universals, for example, implicational universals of the form ‘If a language has Y, then it also has X’ (e.g., ‘If in a language adjectives precede the noun they modify, then the demonstrative does also’). Universals are rarely exceptionless, and quantitative and statistical techniques are used to find and evaluate universals. Terms like ‘noun’ and ‘verb’ in linguistic universals must be defined in a cross-linguistically valid way, that is, as comparative concepts. A variety of explanations have been offered for linguistic universals, including language learning, language processing, conceptual structure, and language change.",
+    "image_url": null
+  },
+  {
+    "id": "e223a86b-8d6d-4a35-b69a-dd9b081c31b2",
+    "slug": "5wqto9iq",
+    "title": "Linguistic Variation",
+    "authors": [
+      "Evan Kidd"
+    ],
+    "doi": "10.21428/e2759450.e223a86b",
+    "link": "https://doi.org/10.21428/e2759450.e223a86b",
+    "abstract": "Languages and their users show considerable variability. While crosslinguistic variation amongst the world’s 7,000 or so languages is self-evident, there exists significant variation amongst individuals (i.e., individual differences) and within and across communities of language users (i.e., sociolinguistic and dialectal variation). For instance, at the individual level, there is variability in the rate with which children acquire language and in adults’ ultimate attainment. There is also consistent language-internal variation in the way users produce language. This is evident both in how they say something (e.g., differences in pronunciation of words) and what they say (e.g., differences in the expression of the same or similar ideas). Finally, there is variation across linguistic communities in the form of dialects, which mark language users as part of a sociolinguistic and geographically defined group. Linguistic variation is important because it sheds light on how languages are acquired and represented, how they interface with other cognitive and social variables, and how variation leads to language change across time.",
     "image_url": null
   },
   {
@@ -1340,8 +1389,8 @@
       "Stephen J. Flusberg",
       "Teenie Matlock"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/hxdvpiaj",
+    "doi": "10.21428/e2759450.28290566",
+    "link": "https://doi.org/10.21428/e2759450.28290566",
     "abstract": "Metaphor involves describing or understanding one thing in terms of another. When talking about “fighting” urges, “wrestling with” a decision, or “swimming in” debt, people use words for physical actions to refer to experiences that are not inherently physical. Researchers call the concept being described the target (or tenor) and the concept used to describe it the source (or vehicle). Metaphor is ubiquitous in virtually all forms of communication, including everyday conversations, political speeches, spontaneous gestures, and visual media. Some metaphors are deliberately crafted to illuminate complex domains (“DNA is a recipe”). Some are so deeply embedded in language they are barely noticeable (“falling in” love). And some are dead, having strayed too far from their original literal meanings (“spill the beans”). Once the province of philosophers and literary theorists, metaphor has become a major topic in cognitive science and many other fields. Researchers want to know why metaphors are so pervasive, how people use and understand them, and what they reveal about the relationship between language and thought.",
     "image_url": null
   },
@@ -1389,10 +1438,34 @@
       "Audun Dahl",
       "Mahesh Srinivasan"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/01qi4kql",
-    "abstract": "Moral views about what is right, wrong, good, and bad change across the lifespan and across history. Infants who hit, bite, or kick their caregivers typically grow into children who condemn most forms of violence. Societies that once accepted slavery and torture now prohibit both, and their values keep changing, as youth develop moral views that challenge those of older generations. Explaining how morality develops across the lifespan–along universal or unique trajectories–is the task of research on moral development.",
+    "doi": "10.21428/e2759450.be02a602",
+    "link": "https://doi.org/10.21428/e2759450.be02a602",
+    "abstract": "Moral views about what is right, wrong, good, and bad change across the lifespan and across history. Infants who hit, bite, or kick their caregivers typically grow into children who condemn most forms of violence. Societies that once accepted slavery and torture now prohibit both, and their values keep changing as youth develop moral views that challenge those of older generations. Explaining how morality develops across the lifespan—along universal or unique trajectories—is the task of research on moral development.",
     "image_url": null
+  },
+  {
+    "id": "74a15520-6887-41a9-8037-e26ac0a3103c",
+    "slug": "a6ji50sl",
+    "title": "Morality",
+    "authors": [
+      "H. Clark Barrett"
+    ],
+    "doi": "10.21428/e2759450.74a15520",
+    "link": "https://doi.org/10.21428/e2759450.74a15520",
+    "abstract": "Morality concerns what is—or is considered to be—right or wrong, good or bad, just or unjust, proper or improper, and virtuous or vicious. It typically refers to these evaluative aspects of human actions, dispositions, and relationships. However, although many theoretical frameworks for morality exist, it has proven difficult to define. The term morality can be used in at least two distinct senses. It can be used normatively, to refer to what actually is good or bad, or descriptively, to refer to what people judge or consider to be good or bad and how this influences people’s lives and actions. It is in the latter descriptive sense that morality has typically been studied in cognitive science. Empirical studies of people’s moral intuitions and judgments aim to uncover the underlying structure of the human moral sense and how it varies across individuals, societies, and history. Because naturalistic approaches to morality take what is right and wrong to be a product of human minds and societies, the descriptive study of human moral judgment and behavior can shed light on normative aspects of morality as well.",
+    "image_url": null
+  },
+  {
+    "id": "27a3a897-7a12-4fdc-9926-d4d5b5517eeb",
+    "slug": "uy9dg3tm",
+    "title": "Morgan’s Canon",
+    "authors": [
+      "Marta Halina"
+    ],
+    "doi": "10.21428/e2759450.27a3a897",
+    "link": "https://doi.org/10.21428/e2759450.27a3a897",
+    "abstract": "Morgan’s canon is a methodological principle widely used in psychology and across the sciences. Originally, it held that behavior should not be attributed to “higher” faculties if “lower” ones suffice. Despite its influence, the canon’s application remains debated. One common interpretation equates “lower” with “simpler” and frames the principle as an application of parsimony. However, critics argue this formulation makes it an unreliable epistemic guide. Alternatively, the canon may serve as a safeguard against anthropomorphic bias. This approach requires researchers to demonstrate that basic mechanisms cannot account for a behavior before they attribute more complex, human-like traits to an animal. Contemporary work on Morgan’s canon examines how we should interpret this principle and its role in scientific research.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p27a3a897-7a12-4fdc-9926-d4d5b5517eeb/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Fig1-71784227789525.png"
   },
   {
     "id": "7772416b-3721-45f0-8ccf-545e409a196f",
@@ -1443,6 +1516,18 @@
     "image_url": null
   },
   {
+    "id": "ce6ded0f-9bc2-4a45-a49b-afc84bf991c6",
+    "slug": "x1cmpaio",
+    "title": "Music Cognition",
+    "authors": [
+      "Josh H. McDermott"
+    ],
+    "doi": "10.21428/e2759450.ce6ded0f",
+    "link": "https://doi.org/10.21428/e2759450.ce6ded0f",
+    "abstract": "Music is a form of communication in which one or more people produce structured sound sequences. When perceived by others, these sound signals can cause the experience of emotions and the impulse to move in synchrony with the sound, and can often be understood by the receiver in a way that allows them to reproduce a similar signal themselves. Humans learn the structural tendencies of the music of their culture over development, and most individuals have some degree of perceptual and productive competence, although there is substantial variation in abilities and taste. Knowledge of music’s structural tendencies allows the listener to anticipate the trajectory of a musical piece and allows music to be represented and stored in compressed form. Music has superficial similarities to language, but current evidence suggests that it recruits perceptual and cognitive brain circuits that are distinct from those supporting speech and language. Although music is practiced in all known cultures, the science of music cognition has historically been oriented towards ideas that are prevalent in academic traditions surrounding Western music. Recent scholarship has begun to address the diversity of music and music perception around the world.",
+    "image_url": null
+  },
+  {
     "id": "2ac71673-4250-4798-b8b4-d40a4c958d52",
     "slug": "yk2x399b",
     "title": "Natural Kinds",
@@ -1452,6 +1537,18 @@
     "doi": "10.21428/e2759450.2ac71673",
     "link": "https://doi.org/10.21428/e2759450.2ac71673",
     "abstract": "The cognitive achievements of human beings would be inconceivable without the ability to classify the world into categories. In addition to Lassie and Rin Tin Tin, most people recognize “dogs” in general. Along with Andrew and Katrina, some people identify “hurricanes” more broadly. Thus, human beings distinguish not just unique individuals but also kinds of things. These kinds can be kinds of concrete objects but also kinds of states, events, processes, and other types of entity. Natural kinds are posited to be the real groupings or classes in the world, which we discover through inquiry, distinguish in thought, and label in language. When taxonomic categories are valid and classification schemes are successful, they are said to reveal natural kinds. Calling them natural kinds is an honorific, meant to distinguish them from other arbitrary groups of individuals.",
+    "image_url": null
+  },
+  {
+    "id": "9d65870e-82e4-45bc-a0f6-8692def7e7c2",
+    "slug": "vfg47thc",
+    "title": "Natural Language Processing",
+    "authors": [
+      "Julia Hockenmaier"
+    ],
+    "doi": "10.21428/e2759450.9d65870e",
+    "link": "https://doi.org/10.21428/e2759450.9d65870e",
+    "abstract": "Natural language processing (NLP) aims to develop systems that can analyze, summarize, translate, or generate text in natural language. NLP applications such as sentiment analysis, machine translation, chatbots, and digital assistants have become widely available in recent years. But how do you actually get a computer to understand or produce natural language? It turns out that much of the progress in NLP, including the recent development of large language models, which have fundamentally changed the field, would be impossible without contemporary hardware and vast volumes of digital text. However, the idea that language understanding or translation could be performed by a machine long predates the invention of electronic computers and had an important influence on philosophy, linguistics, and cognitive science.",
     "image_url": null
   },
   {
@@ -1489,6 +1586,18 @@
     "link": "https://doi.org/10.21428/e2759450.3d4df41d",
     "abstract": "Neuroplasticity is the capacity of the brain to change as a result of external influence and internal activity. It underpins learning from the environment, from others and from our own thoughts. Neuroplasticity occurs during sensory and cultural learning, adaptation to bodily differences (e.g., blindness, deafness, limb loss) and in response to nervous system damage (e.g., stroke). The term encompasses a wide variety of neurobiological mechanisms at different scales, from strengthening a single synapse to enlarging a fiber pathway. Anatomical neuroplasticity involves structural change, such as enhancement of axonal fibers or synaptic pruning. In functional neuroplasticity, neural structures change their response properties and behavioral role, sometimes without correspondingly large changes in anatomy, for example, by differential use of preexisting anatomical pathways. The potential for neuroplasticity peaks during development but continues throughout the lifespan.",
     "image_url": null
+  },
+  {
+    "id": "03877373-1013-46bb-89f0-a786661519cb",
+    "slug": "hnpt2een",
+    "title": "Neuroscience of Action",
+    "authors": [
+      "Laurel J. Buxbaum"
+    ],
+    "doi": "10.21428/e2759450.03877373",
+    "link": "https://doi.org/10.21428/e2759450.03877373",
+    "abstract": "From the perspective of human cognitive neuroscience, actions are mental and neural processes involved in representing, planning, and controlling goal-directed behaviors to produce changes in the external world or in the self. Current knowledge about the brain’s action system derives from two main sources: studies of apraxia, a group of disorders in which learned, purposeful movement is disrupted despite preserved basic motor function, and the use of brain imaging methods to examine how actions are organized in the healthy brain. The action system is often conceptualized as organized in a hierarchy containing both low-level sensorimotor and higher-level cognitive representations and processes. Mental representations of action also support a range of cognitive and language functions that may not require overt movement. The high-level human action system is largely concentrated in the left hemisphere. It operates through two specialized neural networks that underlie the planning and execution of skilled behavior and mediate the participation of action representations in a range of cognitive and language processes.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p03877373-1013-46bb-89f0-a786661519cb/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Neurosci_of_Action_Figure_1-51780522269014.jpg"
   },
   {
     "id": "9793d1ae-c726-4096-bf96-edecba841ed5",
@@ -1552,6 +1661,18 @@
     "image_url": "https://assets.pubpub.org/6kl2093x/71760554550955.png"
   },
   {
+    "id": "e63a3626-8b45-4ecd-9020-8ab0f39b5b80",
+    "slug": "jgrxctkf",
+    "title": "Ockham’s Razor",
+    "authors": [
+      "Elliott Sober"
+    ],
+    "doi": "10.21428/e2759450.e63a3626",
+    "link": "https://doi.org/10.21428/e2759450.e63a3626",
+    "abstract": "Ockham’s razor (also known as the principle of parsimony or the principle of simplicity) encompasses a variety of possible principles, all of which regard the simplicity of a theory as a virtue. The central question about the razor is when and why parsimony is epistemically relevant to the evaluation of hypotheses. People find simple theories easy to understand and beautiful to behold but that does not show why simplicity is relevant to saying whether a theory is true. Ockham’s razor has been used in psychology to justify behaviorism, to criticize the dreaded error of anthropomorphism, to criticize the less-dreaded error of anthropodenial, to criticize the hypothesis that chimpanzees are mind readers, and to defend the claim that they are. Philosophers and statisticians have disagreed about the status of Ockham’s razor. On the philosophy side, some think it is bunk, whereas others think it is indispensable. In between these two extremes, some philosophers find justifications for some applications of Ockham’s razor while being skeptical about others.",
+    "image_url": null
+  },
+  {
     "id": "cdacaf45-af4b-4f72-bf8a-c5ab07460f3c",
     "slug": "3r6pj6pn",
     "title": "Open Science",
@@ -1562,6 +1683,18 @@
     "doi": "10.21428/e2759450.cdacaf45",
     "link": "https://doi.org/10.21428/e2759450.cdacaf45",
     "abstract": "Open science refers to a set of principles and practices that promote transparency in science. The core idea is to make it easy for others to access, verify, and build on scientific research, for example, by reanalyzing data, critiquing methods, running replication studies, or identifying errors or sources of bias. Examples of open science include preregistration; sharing of data, research materials, and analysis scripts; disclosure of funding and conflicts of interest; and open access to research articles. Proponents usually acknowledge that transparency needs to be weighed against other ethical priorities such as participant privacy—a key guiding principle is that research should be as “open as possible and as closed as necessary.”",
+    "image_url": null
+  },
+  {
+    "id": "c31862e7-86f0-4918-b18b-e00f3a224ea8",
+    "slug": "rsn26sdv",
+    "title": "Organizing",
+    "authors": [
+      "Robert J. Glushko"
+    ],
+    "doi": "10.21428/e2759450.c31862e7",
+    "link": "https://doi.org/10.21428/e2759450.c31862e7",
+    "abstract": "Organizing is a fundamental and pervasive activity. We organize things, we organize people, and we organize information. We also organize information about things, people, and information itself. As the scale of organizing increases, businesses, governments, and institutions systematize models like these with more precise semantics to support efficient action and interaction. Many rely on software that ingests data, sorts it, and deletes it to facilitate these organizing activities. An abstract, unifying perspective treats organizing as a design problem guided by three common questions across domains: What is being organized? Why is it being organized? How is it being organized? The answers to these questions define an organizing system—an intentionally arranged collection of resources and the interactions they support. Organizing systems can be physical or digital, personal or institutional, or rigid or adaptive, but all of them share the goal of enabling purposeful action with the resources they organize.",
     "image_url": null
   },
   {
@@ -1887,8 +2020,8 @@
     "authors": [
       "John T. Wixted"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/608a12kc",
+    "doi": "10.21428/e2759450.46176256",
+    "link": "https://doi.org/10.21428/e2759450.46176256",
     "abstract": "Signal detection theory is a theoretical framework for understanding how decisions are made under uncertainty. It applies whenever judgments must be based on noisy, imperfect evidence—such as deciding whether a faint stimulus was present, whether a face was seen before, whether a medical test result indicates disease, or whether a defendant is guilty. In such situations, observed accuracy reflects not only how well evidence from two states of the world can be distinguished (discriminability) but also how decisively or cautiously the decision maker sets their criterion for responding (response bias). Signal detection theory (SDT) provides principled measures that separate these two components, allowing performance to be conceptualized and quantified in a theoretically coherent way. Although the core ideas underlying SDT date back more than a century, they remain essential today because intuition and simple accuracy measures based on alternative theories often confound sensitivity and bias, leading researchers to draw misleading conclusions. This article reviews the central concepts of SDT, explains the computation and interpretation of its key measures, and considers its enduring foundational role across psychology, neuroscience, medicine, and related fields.",
     "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p46176256-2f06-4b0b-8586-ce86915c50c0/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Fig1-51780426055285.png"
   },
@@ -2195,6 +2328,18 @@
     "image_url": null
   },
   {
+    "id": "c223599e-2e8b-4930-84fa-052ca65e758a",
+    "slug": "9fobb2nk",
+    "title": "Vagueness",
+    "authors": [
+      "Paul Égré"
+    ],
+    "doi": "10.21428/e2759450.c223599e",
+    "link": "https://doi.org/10.21428/e2759450.c223599e",
+    "abstract": "Vagueness, in its broadest sense, refers to the uncertainty present in various representations. A vague memory of a trip signifies uncertainty of what the trip involved or whether it even happened. A vague feeling that it will rain is an uncertain anticipation of that event. A vague answer is an utterance that does not settle a question, and a vague estimate is the result of an imprecise measurement. One kind of vagueness particularly prominent in cognitive science is lexical vagueness, which concerns uncertainty about lexical meaning. A sentence like, “Mary has 11 siblings,” has a precise meaning: to establish whether it is true or false, it suffices to count Mary’s siblings and to verify whether the total is 11. By contrast, a sentence like, “Mary has many siblings,” only has a vague meaning: “many” does not refer to any explicit number, and even after counting, it can remain unclear whether the sentence is true or false. Vague words are omnipresent in language, and they include gradable adjectives (like “tall,” “old,” and “beautiful”) but also verbs (“love” and “hate”) and nouns (“heap,” “game,” and “justice”), which all lack precise definition. A challenge is to explain how vague words can be informative when their meaning is uncertain.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pc223599e-2e8b-4930-84fa-052ca65e758a/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/step_sigmoid-21784159049850.png"
+  },
+  {
     "id": "bc3a43dd-6cd2-4cb3-9b7f-6205e3409598",
     "slug": "bg66cvhq",
     "title": "Vestibular System",
@@ -2297,8 +2442,8 @@
     "authors": [
       "Jennifer M. Rodd"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/8p0rfzey",
+    "doi": "10.21428/e2759450.5ff6246e",
+    "link": "https://doi.org/10.21428/e2759450.5ff6246e",
     "abstract": "A word’s meaning is the set of knowledge associated with a particular spoken, written, or signed word form that captures what the word refers to and how it is used and understood in context. This information is referred to as lexical–semantic knowledge and is typically distinguished from grammatical, or syntactic, information. Word meanings are a basic unit of linguistic knowledge and are combined together to express complex meanings in phrases and sentences. Cognitive theories of word meaning explore how word meanings are learned, represented, and processed.",
     "image_url": null
   },
@@ -2316,39 +2461,147 @@
     "image_url": null
   },
   {
-    "id": "03877373-1013-46bb-89f0-a786661519cb",
-    "slug": "hnpt2een",
-    "title": "Neuroscience of Action",
+    "id": "b685c075-5479-47ce-9f8a-56016dc6356e",
+    "slug": "ob3n405x",
+    "title": "Depiction",
     "authors": [
-      "Laurel J. Buxbaum"
+      "Robert Briscoe"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/hnpt2een",
-    "abstract": "From the perspective of human cognitive neuroscience, actions are mental and neural processes involved in representing, planning, and controlling goal-directed behaviors to produce changes in the external world or in the self. Current knowledge about the brain’s action system derives from two main sources: studies of apraxia, a group of disorders in which learned, purposeful movement is disrupted despite preserved basic motor function, and the use of brain-imaging methods to examine how actions are organized in the healthy brain. The action system is often conceptualized as organized in a hierarchy containing both low-level sensorimotor and higher-level cognitive representations and processes. Mental representations of action also support a range of cognitive and language functions that may not require overt movement. The high-level human action system is largely concentrated in the left hemisphere. It operates through two specialized neural networks that underlie the planning and execution of skilled behavior and mediate the participation of action representations in a range of cognitive and language processes.",
-    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/p03877373-1013-46bb-89f0-a786661519cb/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Neurosci_of_Action_Figure_1-51780522269014.jpg"
+    "doi": "10.21428/e2759450.b685c075",
+    "link": "https://doi.org/10.21428/e2759450.b685c075",
+    "abstract": "Pictures are puzzling. On the one hand, there is the fact of pictorial diversity: pictures are artifacts produced for a diverse range of purposes, using a variety of methods and materials, and exemplifying many different styles. On the other hand, there is general agreement, at least among philosophers, that depiction is a functional kind. Whether an artifact is a picture depends, broadly speaking, on the way it is used, on how intended viewers are supposed to interpret or respond to it. This suggests that there may be theoretically interesting unity beneath the apparent diversity. But what function do different types of pictures characteristically perform? What is essential to picturing? One starting point is the idea that depiction, unlike language, is a distinctively visual form of representation. To interpret a photograph of an object, for example, you need to see it, and what you understand, when you look at the photograph, concerns the way the depicted object visually appears (or appeared) relative to a certain spatial point of view. Neither of these things need be true of a description of an object. The idea that pictures are distinctively visual representations, although intuitive, has been developed in a variety of competing ways. In particular, there is room for debate concerning both the respects in which depiction is distinctively visual as well as the relevant notion of representation.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pb685c075-5479-47ce-9f8a-56016dc6356e/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/panel-of-the-horses-chauvet-cave-replica-6349-01783546324970.jpg"
   },
   {
-    "id": "ce6ded0f-9bc2-4a45-a49b-afc84bf991c6",
-    "slug": "x1cmpaio",
-    "title": "Music Cognition",
+    "id": "fe9529e4-41de-4ad7-be0b-197b99947058",
+    "slug": "xyhzydtg",
+    "title": "Associationism",
     "authors": [
-      "Josh H. McDermott"
+      "Robin A. Murphy"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/x1cmpaio",
-    "abstract": "Music is a form of communication in which one or more people produce structured sound sequences. When perceived by others, these sound signals can cause the experience of emotions and the impulse to move in synchrony with the sound, and can often be understood by the receiver in a way that allows them to reproduce a similar signal themselves. Humans learn the structural tendencies of the music of their culture over development, and most individuals have some degree of perceptual and productive competence, although there is substantial variation in abilities and taste. Knowledge of music’s structural tendencies allows the listener to anticipate the trajectory of a musical piece, and allows music to be represented and stored in compressed form. Music has superficial similarities to language, but current evidence suggests that it recruits perceptual and cognitive brain circuits that are distinct from those supporting speech and language. Although music is practiced in all known cultures, the science of music cognition has historically been oriented towards ideas that are prevalent in academic traditions surrounding Western music. Recent scholarship has begun to address the diversity of music and music perception around the world.",
+    "doi": "10.21428/e2759450.fe9529e4",
+    "link": "https://doi.org/10.21428/e2759450.fe9529e4",
+    "abstract": "Associationism proposes that most (if not all) animal—including human—understanding, and the ability to act upon that understanding, is the result of learned mental associations. Associations can be thought of as theoretical connections between remembered or imagined experiences. Although associationism may seem a limited psychological perspective on the contents and mechanisms of thought, research suggests it is richer than might be expected. Associations may reflect everything we know: the strength of the learning of an experience, the physical intensity of experience, the summation of similar previous experiences, and the attention devoted to those experiences as well as their perceived value. From these connections, individuals construct an understanding of their environment, helping them understand how things relate to one another, and this provides the data employed to interact, explore, decide, and achieve goals. Associationism explains how a dog acts and learns regarding the sights, smells, and sounds relevant for dinner, just as it does for a person. The goals for a psychological theory of association are threefold. First, they aim to describe the conditions that encourage association formation. Second, they aim to describe the content of those associations, what is remembered and linked in the mind. Third, theories of association aim to explain how associations translate into action. Finally, moving beyond theory to describe the workings of the brain, some associationists attempt to relate the dynamics and content of associations to brain cells (i.e., neurons) and their connections.",
     "image_url": null
   },
   {
-    "id": "74a15520-6887-41a9-8037-e26ac0a3103c",
-    "slug": "a6ji50sl",
-    "title": "Morality",
+    "id": "f1b6c64e-0d80-4337-b55d-8dfc5b9dfaf2",
+    "slug": "2c0dzjpe",
+    "title": "Syntax",
     "authors": [
-      "H. Clark Barrett"
+      "Rachel Nordlinger"
     ],
-    "doi": null,
-    "link": "https://oecs.mit.edu/pub/a6ji50sl",
-    "abstract": "Morality concerns what is – or is considered to be – right or wrong, good or bad, just or unjust, proper or improper, virtuous or vicious. It typically refers to these evaluative aspects of human actions, dispositions, and relationships. However, while many theoretical frameworks for morality exist, it has proven difficult to define. The term morality can be used in at least two distinct senses. It can be used normatively, to refer to what actually is good or bad, or descriptively, to refer to what people judge or consider to be good or bad and how this influences people’s lives and actions. It is in the latter, descriptive sense, that morality has typically been studied in cognitive science. Empirical studies of people’s moral intuitions and judgments aim to uncover the underlying structure of the human moral sense and how it varies across individuals, societies, and history. Because naturalistic approaches to morality take what is right and wrong to be a product of human minds and societies, the descriptive study of human moral judgment and behavior can shed light on normative aspects of morality as well.",
+    "doi": "10.21428/e2759450.f1b6c64e",
+    "link": "https://doi.org/10.21428/e2759450.f1b6c64e",
+    "abstract": "Syntax is the study of sentence structure—the ways in which words are combined into meaningful phrases and sentences. Syntax is what allows language users to describe and understand the details of complex events and attribute states and actions to entities in the world. It therefore provides a window into how the human mind represents and processes complex information. Sentences are not just strings of words, as shown by the fact that the English sentence “The dog chased the cat across the road” has the same words as the sentence “The cat across the road chased the dog,” yet they have very different meanings and describe different events. Furthermore, the string “Road the chased dog across the the cat” also has the same words but means nothing at all. The rules of syntax help to account for these facts, by determining which combinations of words are grammatical (or well formed) in a given language and how the arrangement of words in a sentence relates to its meaning. Central components of syntax include the linear ordering of words, the expression of grammatical relations such as subject and object, and the hierarchical grouping of words into phrases and larger constituents. Syntactic research investigates which aspects of syntactic structure are universal to all human languages, the ways in which languages vary, and the interface between syntactic structure and other elements of the linguistic system such as semantics, morphology, and discourse structure.",
+    "image_url": null
+  },
+  {
+    "id": "20e2f409-d06f-427d-814b-1d8d30691bd9",
+    "slug": "8tkz4eis",
+    "title": "Deductive Reasoning",
+    "authors": [
+      "Ruth M.J. Byrne"
+    ],
+    "doi": "10.21428/e2759450.20e2f409",
+    "link": "https://doi.org/10.21428/e2759450.20e2f409",
+    "abstract": "An enduring question that has preoccupied humankind for centuries is whether humans are rational beings. Are people capable of abstract hypothetical thought, and can they reason well from the information available to them to infer a good conclusion? When people reason deductively, they try to reach a conclusion that must be true provided the information on which it is based is true. Experiments have been carried out on a wide variety of deductive inferences, and conditional inferences are one of the most commonly studied. People find some conditional inferences easy to make and others very difficult. Their mistakes are informative about the sorts of mental representations and cognitive processes that they rely on to make inferences.",
+    "image_url": null
+  },
+  {
+    "id": "ac0b2c11-5b12-4675-b1a6-2a512e7b5d74",
+    "slug": "qf5f7ox3",
+    "title": "Perceptual Constancy",
+    "authors": [
+      "E. J. Green"
+    ],
+    "doi": "10.21428/e2759450.ac0b2c11",
+    "link": "https://doi.org/10.21428/e2759450.ac0b2c11",
+    "abstract": "Perceptual constancy refers to the ability to perceive the same worldly property despite variation in patterns of stimulation received at the sense organs. For example, as you view a penny at various slants, it continues to appear circular despite changes in the shape of the image it projects onto the retina. Likewise, when you perceive a white wall under uneven illumination, you perceive the wall as uniformly white despite variation in the intensity of the light that different parts of the wall supply to the eyes. Perceptual constancy thus involves a type of stability in the outputs of perceptual systems (perceptual representations of objects or properties in the environment) despite variation in their inputs (patterns of proximal stimulation).",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pac0b2c11-5b12-4675-b1a6-2a512e7b5d74/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/Perceptual_Constancy_fig_1-01789072369833.png"
+  },
+  {
+    "id": "a8d2f786-4b98-49fd-b2f5-b8c8c592fa5c",
+    "slug": "rkp74t0d",
+    "title": "AI and Education",
+    "authors": [
+      "Shayan Doroudi"
+    ],
+    "doi": "10.7551/e2759450.a8d2f786",
+    "link": "https://doi.org/10.7551/e2759450.a8d2f786",
+    "abstract": "Among both the general public and researchers today, the intersection of artificial intelligence (AI) and education typically brings to mind the various ways in which AI can be used in educational settings. This topic is a focus of intense interest today, as large language models (LLMs) are seen by some as enabling new opportunities in education and by others as introducing new threats to education (e.g., using LLMs for cognitive offloading or cheating). However, AI and education are two fields that have been historically connected in a much deeper way, going back to the early days of AI and cognitive science. AI research can help to understand how people learn and how to thereby improve educational practice; similarly, education may offer insights for how to best study learning in humans and machines, thereby advancing AI.",
+    "image_url": null
+  },
+  {
+    "id": "f8aaf0f1-a00c-463c-a921-9475a029c4e7",
+    "slug": "939qdsx6",
+    "title": "Risk and Uncertainty",
+    "authors": [
+      "Uma R. Karmarkar"
+    ],
+    "doi": "10.7551/e2759450.f8aaf0f1",
+    "link": "https://doi.org/10.7551/e2759450.f8aaf0f1",
+    "abstract": "Risk can be defined by a person’s subjective perception of uncertain outcomes but also by objective probabilities. For example, a risky prospect like a coin flip has unknown outcomes with known probabilities (50% heads, 50% tails.) In general, people interpret information about risky situations in ways that reflect risk aversion when there are possible gains but reflect risk seeking when the alternative is a certain loss. Although uncertainty sometimes refers to risk, it encompasses a broader realm of situations, including ambiguity, which refers to situations with unknown outcomes or with unknown (or imprecisely known) probabilities. These situations are common in everyday life, arising when people evaluate some chance of rain or whether a particular seat might be available on a flight. Generally, people find ambiguity aversive in ways that have meaningful behavioral consequences. However, risk and ambiguity attitudes vary between individuals. Furthermore, a person might be risk averse in a financial situation but risk seeking in a social one, illustrating that such attitudes and perceptions can also vary within a single individual.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pf8aaf0f1-a00c-463c-a921-9475a029c4e7/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/OECS_Risk1-vert-61795044014404.png"
+  },
+  {
+    "id": "42e071e9-e62e-42c7-b160-ae4674e53f59",
+    "slug": "hiaxe7jh",
+    "title": "Joint Action",
+    "authors": [
+      "Natalie Sebanz"
+    ],
+    "doi": "10.7551/e2759450.42e071e9",
+    "link": "https://doi.org/10.7551/e2759450.42e071e9",
+    "abstract": "When two or more agents coordinate their actions to bring about a change in the environment, they perform a joint action. Prominent examples include taking a walk together, painting a house, moving furniture, or cooking together. The ability to engage in joint action is also crucial for many social interactions involving a high level of skills, be it making music together, performing joint surgery, dancing, or playing team sports. Cognitive science research on joint action has focused on the behavioral, cognitive, and neural mechanisms that enable individuals to form mental representations of each other’s contributions, to predict each other’s actions, and to coordinate their actions in time. This work has contributed to our understanding of how individual perception, action, and cognition are modulated in the service of joint action as well as revealing how processes underlying joint action interact with other social cognitive abilities. Current research aims to expand our understanding of joint action by studying real-world interactions, the role of interbrain synchronization, and interactions within larger groups. Joint action research is important for cognitive science because it contributes to our understanding of the social mind as well as advancing the development of human–robot interaction.",
+    "image_url": null
+  },
+  {
+    "id": "944f88c7-7b5e-4fb8-b05b-8a6641b6943f",
+    "slug": "hmzfuqou",
+    "title": "Predictive Processing",
+    "authors": [
+      "Jakob Hohwy"
+    ],
+    "doi": "10.7551/e2759450.944f88c7",
+    "link": "https://doi.org/10.7551/e2759450.944f88c7",
+    "abstract": "Predictive processing is a broad theoretical framework for explaining mind and cognition. According to this framework, agents have internal models of their likely environment and bodily states; they use this model to generate expectations for what their sensory observations should be, which they can compare to their actual observations, using the mismatch to update their perceptual beliefs about the state of the world. Agents can also use their model to guide action by using the model to generate observations they prefer to receive and selectively sampling the world until they do receive them. For example, an agent prefers to be on the other side of the road and uses their internal model of roads and cars to generate the proprioceptive and visual observations they would expect to receive if they were to walk to the other side; they start walking so those expected observations can occur, and they begin to receive their expected proprioceptive observations. However, looking to the side, they receive unexpected visual observations from a speeding car that cause them to update their perceptual beliefs and generate new expected observations; they turn back and plan a new course of action. In this predictive process, the main burden for the agent is on how they structure, update, and simplify their internal model over time. Predictive processing is an influential paradigm in cognitive science and many other academic disciplines which is used to explain and unify perception, attention, and decision-making. Predictive processing is employed as an interpretative lens on an extraordinarily wide range of perceptual and cognitive phenomena.",
+    "image_url": null
+  },
+  {
+    "id": "5ce039d8-534b-4c32-9d92-72af039e38e5",
+    "slug": "2u16ljco",
+    "title": "Degrees of Consciousness",
+    "authors": [
+      "Andrew Y. Lee"
+    ],
+    "doi": "10.7551/e2759450.5ce039d8",
+    "link": "https://doi.org/10.7551/e2759450.5ce039d8",
+    "abstract": "An entity is conscious, in the phenomenal sense, just in case there is something it is like to be that entity, meaning it has first-person experiences. Whether consciousness comes in degrees is a matter of whether some creatures (or mental states) are more or less conscious than others. For example, if humans are more conscious than fish, or if high-arousal states are more conscious than drowsy states, then consciousness comes in degrees. The question of whether consciousness comes in degrees arises across cognitive science—in the clinical assessment of disorders of consciousness, in research on animal and infant minds, and in debates about artificial consciousness. Yet there is no consensus on whether consciousness does in fact come in degrees. There is even controversy over whether the very idea of degrees of consciousness is coherent. Making progress requires disentangling degrees of consciousness from several nearby ideas, including vagueness, continuity, and multidimensionality.",
+    "image_url": null
+  },
+  {
+    "id": "fcf12eb2-f391-4b52-8c6f-cc0b9518b56e",
+    "slug": "71shv0bk",
+    "title": "Model Fitting",
+    "authors": [
+      "Julia M. Haaf"
+    ],
+    "doi": "10.7551/e2759450.fcf12eb2",
+    "link": "https://doi.org/10.7551/e2759450.fcf12eb2",
+    "abstract": "Model fitting is the process of determining the values of parameters of a statistical model that are optimal for capturing patterns of a given dataset. In cognitive science, statistical models are used to describe and explain human behavior, such as choices or response times, using unknown parameters. These parameters are mathematical variables that describe certain characteristics of the model such as the mean and variability of response times. Models are fit to behavioral data by estimating the values of these unknown parameters such that the data are described as accurately as possible. The criterion used to assess what “accurate fit” means depends on the estimation algorithm. The goal of model fitting is to better understand the nature of cognitive processes and, in many cases, to compare different models that relate to competing theoretical accounts.",
+    "image_url": "https://assets.pubpub.org/ce2759450-b8e2-433a-a70d-45aff0f75d45/pfcf12eb2-f391-4b52-8c6f-cc0b9518b56e/ue722d345-f913-4c4e-a39f-cdb5f2e8788d/hist_dat-01793143108300.png"
+  },
+  {
+    "id": "015cbdf0-f553-4213-9960-d6dab42ca383",
+    "slug": "nl5qjii1",
+    "title": "Abduction",
+    "authors": [
+      "Igor Douven"
+    ],
+    "doi": "10.7551/e2759450.015cbdf0",
+    "link": "https://doi.org/10.7551/e2759450.015cbdf0",
+    "abstract": "Abduction is a mode of reasoning in which reasoners are guided by explanatory considerations. For instance, someone may infer that Jim, a not too bright student, cheated on the exam for which he is known to have been unprepared because cheating best explains why he passed. Experimental evidence shows that people frequently use this type of inference in daily reasoning. Abduction has also been said to occupy a central place in scientific methodology, warranting the acceptance of the best explanation of the available data. At the same time, abduction has been criticized for being either redundant or giving rise to irrational reasoning, the latter critique mostly coming from Bayesian researchers. Much recent work on abduction has gone into clarifying what it actually is, into challenging the Bayesian criticisms directed against abduction, and into defending abduction as an ecologically, rather than universally, rational mode of reasoning.",
     "image_url": null
   }
 ]

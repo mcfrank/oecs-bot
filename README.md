@@ -51,7 +51,7 @@ When happy: `python scripts/generate_summaries.py --force` regenerates all.
   from your personal accounts. Needs the `PERSONAL_*` secrets; skips if unset.
 - **`refresh.yml`** — manual (`workflow_dispatch`). Re-fetch + re-summarize when
   OECS publishes new articles. Commits updated data.
-  **Currently fails on GitHub** (PubPub refuses the login there, 403): run the two
+  **Currently fails on GitHub** (Cloudflare challenges the PubPub login there): run the two
   scripts under "Local use" and commit `data/` instead.
 
 Secrets (repo settings): `BLUESKY_USERNAME`, `BLUESKY_PASSWORD`, `TWITTER_API_KEY`,

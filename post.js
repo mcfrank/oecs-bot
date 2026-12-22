@@ -128,6 +128,7 @@ async function postTwitter(text, image, alt, replyText) {
       await client.v2.tweet(replyText, { reply: { in_reply_to_tweet_id: main.data.id } });
     } catch (e) {
       console.error('Twitter link-reply failed:', e.message);
+      process.exitCode = 1;
     }
   }
   return main.data.id;
@@ -180,6 +181,8 @@ async function main() {
 
   const record = { id: article.id, slug: article.slug, title: article.title, date: new Date().toISOString() };
 
+  // A rejected post sets a failing exit code, so the GitHub run fails and sends an
+  // email. The other platform still posts and the history is still written.
   try {
     const res = await postBluesky(bskyText, image, alt);
     record.bluesky_uri = res.uri;
@@ -187,6 +190,7 @@ async function main() {
     console.log(`Posted to Bluesky: ${record.bluesky_uri}`);
   } catch (e) {
     console.error('Bluesky post failed:', e.message);
+    process.exitCode = 1;
   }
 
   try {
@@ -194,6 +198,7 @@ async function main() {
     console.log(`Posted to Twitter: ${record.tweet_id}`);
   } catch (e) {
     console.error('Twitter post failed:', e.message, e.data?.detail || '');
+    process.exitCode = 1;
   }
 
   if (!record.bluesky_uri && !record.tweet_id) {

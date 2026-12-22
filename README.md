@@ -43,6 +43,8 @@ When happy: `python scripts/generate_summaries.py --force` regenerates all.
 ## Automation (GitHub Actions)
 
 - **`post.yml`** — daily, 13:00 UTC (9am EDT) on weekdays. Commits `posted.json`.
+  The run fails (and GitHub emails) if either platform rejects the post, even though
+  the other one posted. Don't re-run it: that would post a second article.
 - **`repost.yml`** — 19:00 UTC weekdays; reposts the day's post. Disable in the
   Actions tab to turn off.
 - **`personal_reshare.yml`** — weekly (Fri 14:00 UTC); reshares the latest post

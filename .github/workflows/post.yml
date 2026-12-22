@@ -33,6 +33,7 @@ jobs:
         run: node post.js
 
       - name: Commit post history
+        if: ${{ !cancelled() }} # record what did post even if one platform failed
         run: |
           git config user.name "oecs-bot"
           git config user.email "actions@github.com"

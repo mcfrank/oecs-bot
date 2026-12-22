@@ -49,6 +49,8 @@ When happy: `python scripts/generate_summaries.py --force` regenerates all.
   from your personal accounts. Needs the `PERSONAL_*` secrets; skips if unset.
 - **`refresh.yml`** — manual (`workflow_dispatch`). Re-fetch + re-summarize when
   OECS publishes new articles. Commits updated data.
+  **Currently fails on GitHub** (PubPub refuses the login there, 403): run the two
+  scripts under "Local use" and commit `data/` instead.
 
 Secrets (repo settings): `BLUESKY_USERNAME`, `BLUESKY_PASSWORD`, `TWITTER_API_KEY`,
 `TWITTER_API_KEY_SECRET`, `TWITTER_ACCESS_TOKEN`, `TWITTER_ACCESS_TOKEN_SECRET`,
@@ -56,6 +58,11 @@ Secrets (repo settings): `BLUESKY_USERNAME`, `BLUESKY_PASSWORD`, `TWITTER_API_KE
 `PERSONAL_BLUESKY_USERNAME`, `PERSONAL_BLUESKY_PASSWORD`, `PERSONAL_TWITTER_API_KEY`,
 `PERSONAL_TWITTER_API_KEY_SECRET`, `PERSONAL_TWITTER_ACCESS_TOKEN`,
 `PERSONAL_TWITTER_ACCESS_TOKEN_SECRET`.
+
+The X app belongs to a different account from @oecs_bot, and the X console only
+issues access tokens for the app's owner. To get tokens for @oecs_bot, run
+`node scripts/authorize_x.js`: it saves them to `.env`. Then update the four
+`TWITTER_*` secrets here.
 
 ## Author mentions
 

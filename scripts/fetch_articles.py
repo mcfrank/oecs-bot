@@ -39,7 +39,12 @@ def login(session, base_url, email, password):
         headers={"Accept": "application/json"},
         timeout=60,
     )
-    resp.raise_for_status()
+    if not resp.ok:
+        # cf-mitigated means Cloudflare blocked us; otherwise PubPub refused the login.
+        raise SystemExit(
+            f"Login failed: HTTP {resp.status_code}, server={resp.headers.get('server')}, "
+            f"cf-mitigated={resp.headers.get('cf-mitigated')}, body: {resp.text[:300]!r}"
+        )
 
 
 def get_json(session, url, params=None):

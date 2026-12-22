@@ -193,7 +193,7 @@ async function main() {
     record.tweet_id = await postTwitter(twitterText, image, alt, twitterReply);
     console.log(`Posted to Twitter: ${record.tweet_id}`);
   } catch (e) {
-    console.error('Twitter post failed:', e.message);
+    console.error('Twitter post failed:', e.message, e.data?.detail || '');
   }
 
   if (!record.bluesky_uri && !record.tweet_id) {

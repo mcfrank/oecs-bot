@@ -1,6 +1,7 @@
 """Fetch OECS articles from the PubPub API and write them to data/.
 
-PubPub now sits behind Cloudflare, which blocks plain HTTP clients (the old bot
+The API lives at oecs.pubpub.org; oecs.mit.edu is now a static site with no API.
+PubPub sits behind Cloudflare, which blocks plain HTTP clients (the old bot
 broke on this). curl_cffi with browser impersonation gets through. Auth uses the
 OECS account (keccak-512 hashed password), same scheme as the crosslinker.
 
@@ -121,6 +122,8 @@ def main():
             "offset": 0,
         },
     )
+    # The API also returns accepted-but-unpublished pubs; those have no releases.
+    pubs = [p for p in pubs if p.get("releases")]
     if args.limit:
         pubs = pubs[: args.limit]
     print(f"Fetched {len(pubs)} pubs from collection")

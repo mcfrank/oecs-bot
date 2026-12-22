@@ -133,7 +133,8 @@
     "bd18e60f-2d3c-40dc-a952-42dd663436a5",
     "4c3b0935-29d1-4d17-9602-e33ef33a2494",
     "e223a86b-8d6d-4a35-b69a-dd9b081c31b2",
-    "5ff6246e-5a1e-4605-b50c-c43663584b7f"
+    "5ff6246e-5a1e-4605-b50c-c43663584b7f",
+    "f1b0237e-fc60-40c7-84b6-c62bc7b3525c"
   ],
   "history": [
     {
@@ -1270,6 +1271,14 @@
       "date": "2026-12-21T21:37:03.320Z",
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n57ioelbgo24",
       "bluesky_cid": "bafyreic6gmkot7uvcrlaenuyanaevqszx3fx3ie4p3h6v4qthj26wqtlde"
+    },
+    {
+      "id": "f1b0237e-fc60-40c7-84b6-c62bc7b3525c",
+      "slug": "or750iar",
+      "title": "Spatial Cognition",
+      "date": "2026-12-22T18:37:51.295Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5bp4tubwb2s",
+      "bluesky_cid": "bafyreihp5gfkcqjswppvlabquv4kgbcdcmcooeuw3c6qcn7covdogmksku"
     }
   ]
 }

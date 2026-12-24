@@ -136,7 +136,8 @@
     "5ff6246e-5a1e-4605-b50c-c43663584b7f",
     "f1b0237e-fc60-40c7-84b6-c62bc7b3525c",
     "4481de80-63d9-42a2-87ee-0ef098143df8",
-    "fed73a94-7df9-4ee8-b90a-8ae4818494e0"
+    "fed73a94-7df9-4ee8-b90a-8ae4818494e0",
+    "61e20c82-2d30-4747-b514-bc4a4bbdc288"
   ],
   "history": [
     {
@@ -1300,6 +1301,15 @@
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5eckk6zdu2s",
       "bluesky_cid": "bafyreic5y2wvwrukojbfinmrcwoeomuwjd3nvwz5qpyztn3vhcmnws3kvi",
       "tweet_id": "2135820459329364135"
+    },
+    {
+      "id": "61e20c82-2d30-4747-b514-bc4a4bbdc288",
+      "slug": "mfsrxxgb",
+      "title": "Cultural Attractors",
+      "date": "2026-12-24T19:28:04.119Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5gsuhzf672g",
+      "bluesky_cid": "bafyreibdhsnw63agmhhvbcnxulxn6w56c5qsv67wlovfswewanz5furata",
+      "tweet_id": "2136182145244610900"
     }
   ]
 }

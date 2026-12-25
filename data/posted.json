@@ -137,7 +137,8 @@
     "f1b0237e-fc60-40c7-84b6-c62bc7b3525c",
     "4481de80-63d9-42a2-87ee-0ef098143df8",
     "fed73a94-7df9-4ee8-b90a-8ae4818494e0",
-    "61e20c82-2d30-4747-b514-bc4a4bbdc288"
+    "61e20c82-2d30-4747-b514-bc4a4bbdc288",
+    "42e071e9-e62e-42c7-b160-ae4674e53f59"
   ],
   "history": [
     {
@@ -1310,6 +1311,15 @@
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5gsuhzf672g",
       "bluesky_cid": "bafyreibdhsnw63agmhhvbcnxulxn6w56c5qsv67wlovfswewanz5furata",
       "tweet_id": "2136182145244610900"
+    },
+    {
+      "id": "42e071e9-e62e-42c7-b160-ae4674e53f59",
+      "slug": "hiaxe7jh",
+      "title": "Joint Action",
+      "date": "2026-12-25T19:15:08.299Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5jcmbsqrk2u",
+      "bluesky_cid": "bafyreic4ab7jkh4pzz6gen6h7jm6rcqd3krulmm44grhzyvr3bybs5hcpy",
+      "tweet_id": "2136541279773229476"
     }
   ]
 }

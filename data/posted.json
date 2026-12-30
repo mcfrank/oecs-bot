@@ -140,7 +140,8 @@
     "61e20c82-2d30-4747-b514-bc4a4bbdc288",
     "42e071e9-e62e-42c7-b160-ae4674e53f59",
     "7678921b-8c08-417a-8dc7-19c3dcccf046",
-    "944f88c7-7b5e-4fb8-b05b-8a6641b6943f"
+    "944f88c7-7b5e-4fb8-b05b-8a6641b6943f",
+    "62f6ee4a-f8ee-4235-ab75-94c6e239b5db"
   ],
   "history": [
     {
@@ -1340,6 +1341,15 @@
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5tjcujcou22",
       "bluesky_cid": "bafyreidzvdn6rlsei6uthd4kxbg6zimgouv7vg4ocm7mqfzxirvb6x66xu",
       "tweet_id": "2138012631801778467"
+    },
+    {
+      "id": "62f6ee4a-f8ee-4235-ab75-94c6e239b5db",
+      "slug": "gv7w7qrt",
+      "title": "Self-Regulation",
+      "date": "2026-12-30T20:09:07.457Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5vxxg5r3m2m",
+      "bluesky_cid": "bafyreibcbknvq3sd56rfqqenmo5h3vxkgixc6tn76252qzxos6l2mko2si",
+      "tweet_id": "2138366806146359733"
     }
   ]
 }

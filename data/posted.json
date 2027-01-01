@@ -142,7 +142,8 @@
     "7678921b-8c08-417a-8dc7-19c3dcccf046",
     "944f88c7-7b5e-4fb8-b05b-8a6641b6943f",
     "62f6ee4a-f8ee-4235-ab75-94c6e239b5db",
-    "032c68ca-f219-4208-ab78-a9cdbee59a25"
+    "032c68ca-f219-4208-ab78-a9cdbee59a25",
+    "0dc92265-e615-4e04-94ec-2e5ba1c1f0e3"
   ],
   "history": [
     {
@@ -1360,6 +1361,15 @@
       "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n5yjik2ldu2h",
       "bluesky_cid": "bafyreihnxgymkuo745n7hpqhz34mifq7ejbgqyin56xn7jbynxjdqwbx7i",
       "tweet_id": "2138734005847548004"
+    },
+    {
+      "id": "0dc92265-e615-4e04-94ec-2e5ba1c1f0e3",
+      "slug": "boh416wu",
+      "title": "Iterated Learning",
+      "date": "2027-01-01T20:45:51.610Z",
+      "bluesky_uri": "at://did:plc:oo6x74txsk3d3n7uytqsnrpc/app.bsky.feed.post/3n632wx3etf2m",
+      "bluesky_cid": "bafyreihr7wi5vgin5jytln2tvbcjjsbvcl4uh47jb4abekdwlcdqkr34p4",
+      "tweet_id": "2139100825796354218"
     }
   ]
 }
